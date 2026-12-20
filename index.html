@@ -1,0 +1,1636 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CEK NOMOR REKENING BANSOS 2026 UNTUK PENGISIAN NOMINASI REKENING PADA PORTAL PERLINSOS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-toast {
+      animation: fadeSlideUp 0.25s ease-out forwards;
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+  </style>
+</head>
+<body class="bg-slate-100 text-slate-800 antialiased min-h-screen flex flex-col">
+
+  <!-- Toast Notifikasi (Tanpa alert()) -->
+  <div id="toast-container" class="fixed bottom-4 left-1/2 -translate-x-1/2 sm:left-auto sm:translate-x-0 sm:right-5 z-50 flex flex-col gap-2 pointer-events-none max-w-md w-full px-4 sm:px-0"></div>
+
+  <!-- Header Utama Ringkas untuk HP -->
+  <header class="bg-gradient-to-r from-emerald-900 via-teal-800 to-emerald-900 text-white shadow-md border-b border-emerald-700/60">
+    <div class="max-w-xl mx-auto px-4 py-4 sm:py-6">
+      <div class="flex flex-col gap-2">
+        <div class="inline-flex items-center gap-1.5 self-start bg-emerald-950/65 border border-emerald-400/30 text-emerald-200 text-[11px] font-semibold px-2.5 py-1 rounded-full">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>KEC. MOJO • BANSOS 2026</span>
+        </div>
+
+        <h1 class="text-base sm:text-xl font-extrabold tracking-tight leading-snug uppercase text-white">
+          CEK NOMOR REKENING BANSOS 2026 UNTUK PENGISIAN NOMINASI REKENING PADA PORTAL PERLINSOS
+        </h1>
+
+        <p class="text-xs text-emerald-100/90 leading-relaxed">
+          Mesin pencari NIK KPM Kecamatan Mojo untuk verifikasi Nama, Bank, No. Rekening, dan Desa.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Bar Profil Pak Arip SELALU ADA & STICKY di Layar HP -->
+  <div class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-emerald-200/90 shadow-xs">
+    <div class="max-w-xl mx-auto px-3.5 py-2 flex items-center justify-between gap-2">
+      <button
+        type="button"
+        id="btn-pak-arip-bar"
+        class="flex items-center gap-2.5 text-left min-w-0 flex-1 rounded-xl p-1 -ml-1 hover:bg-emerald-50/80 active:bg-emerald-100/80 transition cursor-pointer"
+        title="Lihat info & panduan Pak Arip"
+      >
+        <div class="relative w-11 h-11 rounded-xl bg-gradient-to-b from-amber-50 to-emerald-100 p-0.5 border border-emerald-300 shadow-2xs shrink-0 overflow-hidden">
+          <img
+            id="pak-arip-custom-photo"
+            alt="Foto Pak Arip"
+            class="hidden w-full h-full object-cover rounded-[10px]"
+          />
+          <svg id="pak-arip-default-avatar" viewBox="0 0 120 120" class="w-full h-full rounded-[10px]" role="img" aria-label="Foto Profil Pak Arip">
+            <defs>
+              <linearGradient id="pakAripMobileBg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#d1fae5" />
+                <stop offset="100%" stop-color="#a7f3d0" />
+              </linearGradient>
+              <linearGradient id="pakAripMobileShirt" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#047857" />
+                <stop offset="100%" stop-color="#065f46" />
+              </linearGradient>
+            </defs>
+            <rect width="120" height="120" rx="16" fill="url(#pakAripMobileBg)" />
+            <path d="M22 118 C24 92, 40 82, 60 82 C80 82, 96 92, 98 118 Z" fill="url(#pakAripMobileShirt)" />
+            <polygon points="48,82 60,96 72,82 66,79 60,88 54,79" fill="#ecfdf5" />
+            <line x1="48" y1="84" x2="62" y2="106" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" />
+            <rect x="57" y="102" width="12" height="10" rx="2" fill="#ffffff" stroke="#065f46" stroke-width="1.5" />
+            <rect x="52" y="68" width="16" height="15" rx="6" fill="#e0a97d" />
+            <ellipse cx="36" cy="54" rx="5" ry="7" fill="#d89d6e" />
+            <ellipse cx="84" cy="54" rx="5" ry="7" fill="#d89d6e" />
+            <rect x="39" y="26" width="42" height="48" rx="20" fill="#e6b085" />
+            <path d="M39 44 C39 25, 48 20, 60 20 C73 20, 81 26, 81 44 C77 35, 69 32, 60 32 C50 32, 43 35, 39 44 Z" fill="#1e293b" />
+            <path d="M68 22 C74 23, 78 27, 80 33" stroke="#94a3b8" stroke-width="2" fill="none" stroke-linecap="round" />
+            <path d="M45 45 Q50 42 55 45" stroke="#1e293b" stroke-width="2.2" fill="none" stroke-linecap="round" />
+            <path d="M65 45 Q70 42 75 45" stroke="#1e293b" stroke-width="2.2" fill="none" stroke-linecap="round" />
+            <rect x="44" y="47" width="13" height="10" rx="2.5" fill="rgba(255,255,255,0.45)" stroke="#0f172a" stroke-width="2" />
+            <rect x="63" y="47" width="13" height="10" rx="2.5" fill="rgba(255,255,255,0.45)" stroke="#0f172a" stroke-width="2" />
+            <line x1="57" y1="51" x2="63" y2="51" stroke="#0f172a" stroke-width="2" />
+            <circle cx="50.5" cy="52" r="2.2" fill="#0f172a" />
+            <circle cx="69.5" cy="52" r="2.2" fill="#0f172a" />
+            <path d="M60 52 L58.5 60 L62 61" stroke="#b97d52" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M53 66 Q60 71.5 67 66" stroke="#7c3f1d" stroke-width="2.3" fill="none" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <div class="min-w-0">
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <span class="text-sm font-extrabold text-slate-900 truncate">Pak Arip</span>
+            <a
+              href="tel:085604247042"
+              onclick="event.stopPropagation();"
+              class="inline-flex items-center gap-1 text-[11px] font-mono font-bold bg-slate-900 text-emerald-300 hover:bg-slate-800 px-2 py-0.5 rounded-md shrink-0"
+              title="Telepon Pak Arip 0856-0424-7042"
+            >
+              <span>0856-0424-7042</span>
+            </a>
+            <span class="inline-flex items-center gap-1 text-[10px] font-bold bg-emerald-100 text-emerald-800 px-1.5 py-0.5 rounded-md shrink-0">
+              <span id="pak-arip-status-dot" class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+              <span id="pak-arip-status-text">Contoh</span>
+            </span>
+          </div>
+          <p class="text-[11px] text-slate-500 truncate">
+            Pendamping Bansos Kec. Mojo • Ketuk untuk info
+          </p>
+        </div>
+      </button>
+
+      <div class="flex items-center gap-1.5 shrink-0">
+        <input
+          type="file"
+          id="pak-arip-photo-input"
+          accept="image/*"
+          class="hidden"
+          aria-label="Pilih foto profil Pak Arip"
+        />
+        <button
+          type="button"
+          id="btn-change-pak-arip-photo"
+          title="Ganti foto profil Pak Arip"
+          class="inline-flex items-center gap-1 rounded-xl bg-amber-50 hover:bg-amber-100 active:bg-amber-200 text-amber-900 font-bold px-2.5 py-2 text-xs border border-amber-300/80 transition cursor-pointer"
+        >
+          <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+          <span>Foto</span>
+        </button>
+
+        <button
+          type="button"
+          id="btn-open-perlinsos-guide"
+          class="inline-flex items-center gap-1 rounded-xl bg-emerald-700 hover:bg-emerald-800 active:bg-emerald-900 text-white font-semibold px-3 py-2 text-xs shadow-2xs transition cursor-pointer"
+        >
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span>Panduan</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Konten Utama Mobile-First (Fokus Mesin Pencari NIK & Hasil) -->
+  <main class="flex-1 max-w-xl w-full mx-auto px-3.5 sm:px-5 py-4 space-y-4">
+
+    <!-- Kartu Kontak Pak Arip SELALU ADA di Halaman Utama -->
+    <section aria-label="Kontak Pak Arip Pendamping Bansos" class="bg-white rounded-2xl shadow-sm border border-emerald-200/90 p-3.5">
+      <div class="flex items-center justify-between gap-2.5">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-800 font-extrabold text-xs flex items-center justify-center border border-emerald-200 shrink-0">
+            PA
+          </div>
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-800">
+              Pak Arip Selalu Ada • Pendamping Kec. Mojo
+            </div>
+            <div class="text-sm font-mono font-extrabold text-slate-900">
+              HP: 0856-0424-7042
+            </div>
+          </div>
+        </div>
+
+        <button
+          type="button"
+          id="btn-copy-pak-arip-hp"
+          class="inline-flex items-center gap-1 rounded-xl bg-slate-100 hover:bg-slate-200 active:bg-slate-300 text-slate-800 font-bold px-2.5 py-2 text-xs border border-slate-200 transition cursor-pointer shrink-0"
+          title="Salin nomor HP Pak Arip"
+        >
+          <svg class="w-3.5 h-3.5 text-slate-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+          </svg>
+          <span>Salin HP</span>
+        </button>
+      </div>
+
+      <div class="grid grid-cols-2 gap-2 mt-2.5 pt-2.5 border-t border-slate-100">
+        <a
+          href="https://wa.me/6285604247042?text=Assalamualaikum%20Pak%20Arip%2C%20mohon%20bantuan%20cek%20nomor%20rekening%20Bansos%202026%20Kecamatan%20Mojo%20untuk%20Portal%20Perlinsos."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center gap-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white font-bold px-3 py-2 text-xs transition"
+        >
+          <span>Chat WhatsApp</span>
+        </a>
+        <a
+          href="tel:085604247042"
+          class="inline-flex items-center justify-center gap-1.5 rounded-xl bg-slate-800 hover:bg-slate-900 active:bg-black text-white font-bold px-3 py-2 text-xs transition"
+        >
+          <span>Telepon Langsung</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 1. MESIN PENCARI UTAMA BERBASIS NIK -->
+    <section aria-labelledby="search-heading" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4">
+      <div class="flex items-center justify-between gap-2 mb-3">
+        <div>
+          <h2 id="search-heading" class="text-base font-extrabold text-slate-900 flex items-center gap-2">
+            <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-emerald-100 text-emerald-700">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z" />
+              </svg>
+            </span>
+            Mesin Pencari NIK KPM
+          </h2>
+        </div>
+        <span id="dataset-counter" class="text-[11px] font-bold bg-slate-100 text-slate-700 px-2.5 py-1 rounded-full shrink-0">
+          0 Data
+        </span>
+      </div>
+
+      <form id="search-form" class="space-y-3">
+        <div>
+          <div class="flex items-center justify-between mb-1">
+            <label for="nik-input" class="block text-xs font-bold uppercase tracking-wider text-slate-600">
+              Masukkan NIK (16 Digit)
+            </label>
+            <span id="nik-digit-badge" class="text-xs font-semibold text-slate-400">0 / 16 digit</span>
+          </div>
+
+          <div class="relative flex items-center">
+            <input
+              type="text"
+              id="nik-input"
+              inputmode="numeric"
+              pattern="[0-9]*"
+              autocomplete="off"
+              maxlength="16"
+              placeholder="Ketik 16 digit NIK atau sebagian NIK..."
+              class="w-full rounded-xl border-2 border-slate-300 bg-slate-50 focus:bg-white focus:border-emerald-600 focus:ring-4 focus:ring-emerald-600/15 pl-3.5 pr-11 py-3.5 text-base font-mono font-bold tracking-wider text-slate-900 placeholder:font-sans placeholder:font-normal placeholder:tracking-normal placeholder:text-sm placeholder:text-slate-400 transition"
+            />
+            <button
+              type="button"
+              id="clear-nik-btn"
+              title="Hapus NIK"
+              aria-label="Hapus input NIK"
+              class="hidden absolute right-2.5 inline-flex items-center justify-center w-8 h-8 rounded-lg bg-slate-200/80 hover:bg-slate-300 text-slate-700 font-bold text-sm transition cursor-pointer"
+            >
+              ✕
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-4 gap-2">
+          <button
+            type="submit"
+            id="btn-cari-nik"
+            class="col-span-3 inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 active:bg-emerald-900 text-white font-bold px-4 py-3.5 text-sm shadow-xs transition cursor-pointer"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z" />
+            </svg>
+            <span>Cari NIK</span>
+          </button>
+
+          <button
+            type="button"
+            id="btn-reset-search"
+            class="col-span-1 inline-flex items-center justify-center rounded-xl bg-slate-100 hover:bg-slate-200 active:bg-slate-300 text-slate-700 font-bold px-3 py-3.5 text-xs border border-slate-200 transition cursor-pointer"
+            title="Reset pencarian"
+          >
+            Reset
+          </button>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2 pt-1">
+          <div>
+            <label for="filter-desa" class="sr-only">Filter Desa</label>
+            <select
+              id="filter-desa"
+              class="w-full rounded-xl border border-slate-300 bg-white focus:border-emerald-600 focus:ring-2 focus:ring-emerald-600/15 px-3 py-2.5 text-xs font-semibold text-slate-700 transition"
+            >
+              <option value="">Semua Desa</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="filter-bank" class="sr-only">Filter Bank</label>
+            <select
+              id="filter-bank"
+              class="w-full rounded-xl border border-slate-300 bg-white focus:border-emerald-600 focus:ring-2 focus:ring-emerald-600/15 px-3 py-2.5 text-xs font-semibold text-slate-700 transition"
+            >
+              <option value="">Semua Bank</option>
+            </select>
+          </div>
+        </div>
+      </form>
+
+      <div class="mt-3 pt-3 border-t border-slate-100 flex items-center gap-1.5 overflow-x-auto pb-0.5 text-[11px]">
+        <span class="font-bold text-slate-500 shrink-0">Uji NIK:</span>
+        <button type="button" data-sample-nik="3506024508760001" class="sample-nik-btn shrink-0 px-2.5 py-1 rounded-lg bg-emerald-50 active:bg-emerald-100 text-emerald-800 font-mono font-semibold border border-emerald-200/80 transition cursor-pointer">
+          3506024508760001
+        </button>
+        <button type="button" data-sample-nik="3506021204810004" class="sample-nik-btn shrink-0 px-2.5 py-1 rounded-lg bg-emerald-50 active:bg-emerald-100 text-emerald-800 font-mono font-semibold border border-emerald-200/80 transition cursor-pointer">
+          3506021204810004
+        </button>
+        <button type="button" data-sample-nik="3506026111690009" class="sample-nik-btn shrink-0 px-2.5 py-1 rounded-lg bg-emerald-50 active:bg-emerald-100 text-emerald-800 font-mono font-semibold border border-emerald-200/80 transition cursor-pointer">
+          3506026111690009
+        </button>
+      </div>
+    </section>
+
+    <!-- 2. HASIL PENCARIAN KPM (NAMA :, BANK :, NO REKENING :, NAMA DESA :) -->
+    <section aria-labelledby="results-heading" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4">
+      <div class="pb-3 border-b border-slate-100">
+        <h2 id="results-heading" class="text-base font-extrabold text-slate-900">
+          Hasil Pencarian Rekening
+        </h2>
+        <p id="results-summary" class="text-xs text-slate-500 mt-0.5">
+          Masukkan 16 digit NIK KPM Bansos 2026 Kecamatan Mojo untuk menampilkan data rekening.
+        </p>
+      </div>
+
+      <div id="results-container" class="mt-3.5 space-y-3"></div>
+    </section>
+
+    <!-- 3. PENGATURAN KONEKSI GOOGLE SPREADSHEET (BISA DILIPAT / DIBUKA) -->
+    <section aria-labelledby="spreadsheet-heading" class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+      <button
+        type="button"
+        id="toggle-sheet-panel-btn"
+        aria-expanded="false"
+        class="w-full p-4 flex items-center justify-between gap-2.5 text-left hover:bg-slate-50 active:bg-slate-100 transition cursor-pointer"
+      >
+        <div class="flex items-center gap-2.5 min-w-0">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-amber-100 text-amber-700 shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M3 14h18m-9-4v8m-7 0h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+          </span>
+          <div class="min-w-0">
+            <h2 id="spreadsheet-heading" class="text-sm font-extrabold text-slate-900 truncate">
+              Pengaturan Google Spreadsheet
+            </h2>
+            <p id="sheet-collapsed-subtitle" class="text-[11px] text-slate-500 truncate">
+              Ketuk untuk buka/tutup koneksi data KPM
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <span id="connection-status-badge" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-50 text-amber-800 border border-amber-200">
+            <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+            <span>Contoh</span>
+          </span>
+          <svg id="toggle-sheet-panel-icon" class="w-5 h-5 text-slate-400 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+          </svg>
+        </div>
+      </button>
+
+      <div id="spreadsheet-panel-body" class="hidden px-4 pb-4 pt-1 border-t border-slate-100 space-y-3.5">
+        <div>
+          <label for="spreadsheet-input" class="block text-xs font-bold text-slate-700 mb-1">
+            URL / ID Google Spreadsheet atau Link CSV Publik
+          </label>
+          <input
+            type="text"
+            id="spreadsheet-input"
+            placeholder="Tempel link Sheets, ID, gviz/tq?tqx=out:csv, atau pub?output=csv..."
+            class="w-full rounded-xl border border-slate-300 bg-slate-50 focus:bg-white focus:border-emerald-600 focus:ring-2 focus:ring-emerald-600/15 px-3.5 py-2.5 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 transition"
+          />
+        </div>
+
+        <div class="grid grid-cols-3 gap-2">
+          <div>
+            <label for="spreadsheet-gid" class="block text-[11px] font-bold text-slate-500 mb-1">
+              GID Sheet
+            </label>
+            <input
+              type="text"
+              id="spreadsheet-gid"
+              value="0"
+              placeholder="0"
+              class="w-full rounded-xl border border-slate-300 bg-slate-50 focus:bg-white focus:border-emerald-600 px-3 py-2.5 text-xs font-mono text-slate-800 transition"
+            />
+          </div>
+
+          <button
+            type="button"
+            id="btn-connect-sheet"
+            class="col-span-2 inline-flex items-center justify-center gap-1.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 active:bg-emerald-900 text-white font-bold px-3.5 py-2.5 text-xs transition cursor-pointer"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
+            </svg>
+            <span>Hubungkan &amp; Muat</span>
+          </button>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <button
+            type="button"
+            id="btn-save-connection"
+            class="flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl bg-slate-800 hover:bg-slate-900 text-white font-semibold px-3 py-2.5 text-xs transition cursor-pointer"
+          >
+            <span>Simpan Koneksi</span>
+          </button>
+
+          <button
+            type="button"
+            id="btn-reload-data"
+            title="Sinkronisasi Ulang"
+            class="inline-flex items-center justify-center gap-1 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold px-3 py-2.5 text-xs border border-slate-200 transition cursor-pointer"
+          >
+            <svg id="reload-icon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+            </svg>
+            <span>Sync</span>
+          </button>
+
+          <button
+            type="button"
+            id="btn-use-sample"
+            class="inline-flex items-center justify-center rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 font-semibold px-3 py-2.5 text-xs border border-amber-200 transition cursor-pointer"
+          >
+            Contoh
+          </button>
+        </div>
+
+        <div class="rounded-xl bg-slate-50 border border-slate-200/80 p-3 text-xs text-slate-600 leading-relaxed">
+          <span id="connection-detail-text">
+            Menggunakan <strong>Data Contoh Kecamatan Mojo (2026)</strong>. Pastikan Spreadsheet dibagikan publik (<em>Anyone with the link can view</em>) atau dipublikasikan ke CSV.
+          </span>
+        </div>
+
+        <div class="border border-slate-200 rounded-xl overflow-hidden">
+          <button
+            type="button"
+            id="toggle-guide-btn"
+            class="w-full flex items-center justify-between px-3.5 py-2.5 bg-slate-50 hover:bg-slate-100 text-left text-xs font-bold text-slate-800 transition cursor-pointer"
+          >
+            <span>Format Kolom Header &amp; Contoh Google Apps Script</span>
+            <svg id="toggle-guide-icon" class="w-4 h-4 text-slate-500 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+
+          <div id="guide-content" class="hidden p-3.5 bg-white border-t border-slate-200 space-y-3 text-xs text-slate-600">
+            <div>
+              <p class="font-bold text-slate-800 mb-1.5">Header Kolom Wajib:</p>
+              <div class="flex flex-wrap gap-1 font-mono text-[11px]">
+                <span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 border border-emerald-200 font-semibold">NIK</span>
+                <span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 border border-emerald-200 font-semibold">NAMA</span>
+                <span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 border border-emerald-200 font-semibold">BANK</span>
+                <span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 border border-emerald-200 font-semibold">NO_REKENING</span>
+                <span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 border border-emerald-200 font-semibold">DESA</span>
+                <span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 border border-slate-200">STATUS_NOMINASI</span>
+              </div>
+              <p class="text-[11px] text-slate-500 mt-1.5">
+                Format kolom <code class="bg-slate-100 px-1 rounded">NIK</code> &amp; <code class="bg-slate-100 px-1 rounded">NO_REKENING</code> sebagai <em>Plain Text</em> agar angka tidak terpotong.
+              </p>
+            </div>
+
+            <div>
+              <div class="flex items-center justify-between mb-1">
+                <p class="font-bold text-slate-800">Google Apps Script (CSV):</p>
+                <button
+                  type="button"
+                  id="btn-copy-gas"
+                  class="text-[11px] font-bold text-emerald-700 hover:text-emerald-900 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200 cursor-pointer"
+                >
+                  Salin Kode
+                </button>
+              </div>
+              <pre id="gas-code-block" class="bg-slate-900 text-emerald-200 text-[11px] p-3 rounded-xl overflow-x-auto leading-relaxed"><code>function doGet(e) {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const sheet = ss.getSheetByName("DATA_KPM_2026") || ss.getSheets()[0];
+  const rows = sheet.getDataRange().getValues();
+  const csv = rows.map(r =&gt; r.map(v =&gt; '"' + String(v).replace(/"/g, '""') + '"').join(",")).join("
+");
+  return ContentService.createTextOutput(csv).setMimeType(ContentService.MimeType.CSV);
+}</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CATATAN PRIVASI SINGKAT DATA KPM -->
+    <section aria-label="Catatan Privasi Data KPM" class="bg-amber-50 border border-amber-200/90 rounded-2xl p-3.5 text-xs text-amber-950 leading-relaxed">
+      <p class="font-bold mb-0.5">Catatan Privasi Data KPM:</p>
+      <p class="text-amber-900/90">
+        NIK, Nama, dan No. Rekening KPM bersifat sensitif. Gunakan khusus untuk pengisian nominasi rekening pada <strong>Portal Perlinsos</strong> wilayah Kecamatan Mojo dan hindari menyebarkan data ke publik.
+      </p>
+    </section>
+
+  </main>
+
+  <!-- Modal / Drawer Panduan & Info Lengkap Pak Arip -->
+  <div id="perlinsos-modal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center p-0 sm:p-4 bg-slate-900/60 backdrop-blur-xs">
+    <div class="bg-white rounded-t-3xl sm:rounded-2xl max-w-md w-full shadow-2xl border border-slate-200 overflow-hidden animate-toast">
+      <div class="bg-emerald-800 text-white px-5 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <span class="w-9 h-9 rounded-xl bg-white/15 flex items-center justify-center font-extrabold text-sm">PA</span>
+          <div>
+            <h3 class="text-base font-bold leading-tight">Pak Arip • Pendamping Bansos</h3>
+            <p class="text-xs text-emerald-100">Kecamatan Mojo • Portal Perlinsos 2026</p>
+          </div>
+        </div>
+        <button
+          type="button"
+          id="btn-close-perlinsos-modal"
+          class="text-emerald-100 hover:text-white p-1.5 rounded-lg hover:bg-white/10 transition cursor-pointer"
+          aria-label="Tutup panduan"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="p-5 space-y-3 text-xs sm:text-sm text-slate-700 max-h-[70vh] overflow-y-auto">
+        <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200/80 text-emerald-950 text-xs leading-relaxed">
+          “Pastikan 16 digit NIK, NAMA, BANK, NO REKENING, dan NAMA DESA sesuai sebelum mengisi nominasi rekening pada <strong>Portal Perlinsos</strong> Kecamatan Mojo. Hubungi Pak Arip di HP <strong>0856-0424-7042</strong> jika ada kendala data.”
+        </div>
+
+        <div class="rounded-xl bg-slate-50 border border-slate-200 p-3 flex items-center justify-between gap-2">
+          <div>
+            <div class="text-[11px] font-bold text-slate-500 uppercase">No. HP Pak Arip</div>
+            <div class="text-sm font-mono font-extrabold text-slate-900">0856-0424-7042</div>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <button
+              type="button"
+              id="btn-modal-copy-hp"
+              class="px-2.5 py-1.5 rounded-lg bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-bold transition cursor-pointer"
+            >
+              Salin
+            </button>
+            <a
+              href="https://wa.me/6285604247042"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="px-2.5 py-1.5 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold transition"
+            >
+              WA
+            </a>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-50 border border-slate-200">
+          <span class="text-xs font-semibold text-slate-700">Foto Profil Pak Arip</span>
+          <div class="flex items-center gap-1.5">
+            <button
+              type="button"
+              id="btn-modal-upload-photo"
+              class="px-2.5 py-1.5 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold transition cursor-pointer"
+            >
+              Ganti Foto
+            </button>
+            <button
+              type="button"
+              id="btn-modal-reset-photo"
+              class="px-2.5 py-1.5 rounded-lg bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-bold transition cursor-pointer"
+            >
+              Reset
+            </button>
+          </div>
+        </div>
+
+        <div class="flex gap-2.5">
+          <span class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-800 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">1</span>
+          <p><strong>Ketuk &amp; Ketik NIK:</strong> Masukkan 16 digit NIK (atau sebagian angka NIK) pada mesin pencari utama.</p>
+        </div>
+        <div class="flex gap-2.5">
+          <span class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-800 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">2</span>
+          <p><strong>Periksa Nama, Bank, No. Rekening &amp; Desa:</strong> Cocokkan identitas KPM dengan data nominasi Portal Perlinsos.</p>
+        </div>
+        <div class="flex gap-2.5">
+          <span class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-800 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">3</span>
+          <p><strong>Salin Sekali Ketuk:</strong> Tekan <em>Salin No. Rekening</em> atau <em>Salin NIK</em> untuk menghindari salah input saat pengisian.</p>
+        </div>
+        <div class="flex gap-2.5">
+          <span class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-800 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">4</span>
+          <p><strong>Sinkronisasi Spreadsheet:</strong> Buka menu <em>Pengaturan Google Spreadsheet</em> untuk menghubungkan sheet terbaru kapan saja.</p>
+        </div>
+      </div>
+
+      <div class="px-5 py-3.5 bg-slate-50 border-t border-slate-100 flex justify-end">
+        <button
+          type="button"
+          id="btn-done-perlinsos-modal"
+          class="w-full sm:w-auto rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold px-5 py-2.5 text-sm transition cursor-pointer"
+        >
+          Mengerti
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Ringkas -->
+  <footer class="bg-white border-t border-slate-200 py-5 mt-4">
+    <div class="max-w-xl mx-auto px-4 flex flex-col items-center text-center gap-1.5 text-[11px] text-slate-500">
+      <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-900 border border-emerald-200/80 font-extrabold text-xs">
+        <span>Teras Mojo</span>
+      </div>
+      <p class="font-semibold text-slate-700">
+        Tempat Edukasi dan Aspirasi dan Layanan Sosial Kecamatan Mojo
+      </p>
+      <p>CEK NOMOR REKENING BANSOS 2026 • Kecamatan Mojo, Kab. Kediri</p>
+      <p>Pendamping: <span class="font-bold text-slate-700">Pak Arip</span> • HP: <a href="tel:085604247042" class="font-mono font-bold text-emerald-700 underline">0856-0424-7042</a> • Portal Perlinsos 2026</p>
+    </div>
+  </footer>
+
+  <script>
+    const STORAGE_KEY_SHEET_INPUT = 'mojo_bansos_2026_sheet_url_or_id';
+    const STORAGE_KEY_SHEET_GID = 'mojo_bansos_2026_sheet_gid';
+    const STORAGE_KEY_PAK_ARIP_PHOTO = 'mojo_bansos_2026_pak_arip_photo';
+    const PAK_ARIP_PHONE_DISPLAY = '0856-0424-7042';
+    const PAK_ARIP_PHONE_RAW = '085604247042';
+
+    const SAMPLE_KPM_DATA = [
+      {
+        NIK: '3506024508760001',
+        NAMA: 'Siti Aminah',
+        BANK: 'BRI',
+        NO_REKENING: '003401089234502',
+        DESA: 'Mojo',
+        STATUS_NOMINASI: 'Siap Nominasi Perlinsos'
+      },
+      {
+        NIK: '3506021204810004',
+        NAMA: 'Bambang Hermawan',
+        BANK: 'BNI',
+        NO_REKENING: '1129485720',
+        DESA: 'Tambibendo',
+        STATUS_NOMINASI: 'Terverifikasi Rekening'
+      },
+      {
+        NIK: '3506026111690009',
+        NAMA: 'Suparmi',
+        BANK: 'Mandiri',
+        NO_REKENING: '1710012948573',
+        DESA: 'Mlati',
+        STATUS_NOMINASI: 'Siap Nominasi Perlinsos'
+      },
+      {
+        NIK: '3506025302850002',
+        NAMA: 'Lilik Suryani',
+        BANK: 'BRI',
+        NO_REKENING: '351201054321509',
+        DESA: 'Keniten',
+        STATUS_NOMINASI: 'Perlu Cek Buku Tabungan'
+      },
+      {
+        NIK: '3506020709740007',
+        NAMA: 'Ahmad Jazuli',
+        BANK: 'BTN',
+        NO_REKENING: '002480150098412',
+        DESA: 'Surat',
+        STATUS_NOMINASI: 'Siap Nominasi Perlinsos'
+      },
+      {
+        NIK: '3506024810880003',
+        NAMA: 'Rina Wijayanti',
+        BANK: 'BRI',
+        NO_REKENING: '634101029481501',
+        DESA: 'Sukoanyar',
+        STATUS_NOMINASI: 'Siap Nominasi Perlinsos'
+      },
+      {
+        NIK: '3506021906720006',
+        NAMA: 'Katimin',
+        BANK: 'BNI',
+        NO_REKENING: '0894127654',
+        DESA: 'Ngadi',
+        STATUS_NOMINASI: 'Terverifikasi Rekening'
+      },
+      {
+        NIK: '3506025501790008',
+        NAMA: 'Endang Wahyuningsih',
+        BANK: 'Mandiri',
+        NO_REKENING: '1710008765432',
+        DESA: 'Petok',
+        STATUS_NOMINASI: 'Siap Nominasi Perlinsos'
+      },
+      {
+        NIK: '3506022407830005',
+        NAMA: 'Mochamad Rosyid',
+        BANK: 'BRI',
+        NO_REKENING: '003401112233508',
+        DESA: 'Kedawung',
+        STATUS_NOMINASI: 'Siap Nominasi Perlinsos'
+      },
+      {
+        NIK: '3506026703710011',
+        NAMA: 'Sumiyati',
+        BANK: 'BRI',
+        NO_REKENING: '634101099887504',
+        DESA: 'Kranding',
+        STATUS_NOMINASI: 'Terverifikasi Rekening'
+      },
+      {
+        NIK: '3506021412800012',
+        NAMA: 'Darmaji',
+        BANK: 'BSI',
+        NO_REKENING: '7219843215',
+        DESA: 'Jugo',
+        STATUS_NOMINASI: 'Siap Nominasi Perlinsos'
+      },
+      {
+        NIK: '3506025005860015',
+        NAMA: 'Yuni Astuti',
+        BANK: 'BNI',
+        NO_REKENING: '1450982311',
+        DESA: 'Maesan',
+        STATUS_NOMINASI: 'Siap Nominasi Perlinsos'
+      },
+      {
+        NIK: '3506020308680014',
+        NAMA: 'Suroto',
+        BANK: 'BRI',
+        NO_REKENING: '351201098765501',
+        DESA: 'Ngetrep',
+        STATUS_NOMINASI: 'Perlu Cek Buku Tabungan'
+      },
+      {
+        NIK: '3506026209900018',
+        NAMA: 'Nurul Hidayah',
+        BANK: 'Mandiri',
+        NO_REKENING: '1710015544332',
+        DESA: 'Mondo',
+        STATUS_NOMINASI: 'Siap Nominasi Perlinsos'
+      }
+    ];
+
+    let appState = {
+      records: [...SAMPLE_KPM_DATA],
+      sourceType: 'sample',
+      sourceLabel: 'Data Contoh Kec. Mojo (2026)',
+      lastUpdated: null,
+      searchNik: '',
+      filterDesa: '',
+      filterBank: ''
+    };
+
+    const dom = {
+      nikInput: document.getElementById('nik-input'),
+      clearNikBtn: document.getElementById('clear-nik-btn'),
+      nikDigitBadge: document.getElementById('nik-digit-badge'),
+      filterDesa: document.getElementById('filter-desa'),
+      filterBank: document.getElementById('filter-bank'),
+      searchForm: document.getElementById('search-form'),
+      btnResetSearch: document.getElementById('btn-reset-search'),
+      resultsContainer: document.getElementById('results-container'),
+      resultsSummary: document.getElementById('results-summary'),
+      datasetCounter: document.getElementById('dataset-counter'),
+
+      spreadsheetInput: document.getElementById('spreadsheet-input'),
+      spreadsheetGid: document.getElementById('spreadsheet-gid'),
+      btnConnectSheet: document.getElementById('btn-connect-sheet'),
+      btnSaveConnection: document.getElementById('btn-save-connection'),
+      btnReloadData: document.getElementById('btn-reload-data'),
+      reloadIcon: document.getElementById('reload-icon'),
+      btnUseSample: document.getElementById('btn-use-sample'),
+
+      connectionStatusBadge: document.getElementById('connection-status-badge'),
+      connectionDetailText: document.getElementById('connection-detail-text'),
+      pakAripStatusDot: document.getElementById('pak-arip-status-dot'),
+      pakAripStatusText: document.getElementById('pak-arip-status-text'),
+
+      toggleSheetPanelBtn: document.getElementById('toggle-sheet-panel-btn'),
+      toggleSheetPanelIcon: document.getElementById('toggle-sheet-panel-icon'),
+      spreadsheetPanelBody: document.getElementById('spreadsheet-panel-body'),
+      sheetCollapsedSubtitle: document.getElementById('sheet-collapsed-subtitle'),
+
+      toggleGuideBtn: document.getElementById('toggle-guide-btn'),
+      toggleGuideIcon: document.getElementById('toggle-guide-icon'),
+      guideContent: document.getElementById('guide-content'),
+      btnCopyGas: document.getElementById('btn-copy-gas'),
+      gasCodeBlock: document.getElementById('gas-code-block'),
+
+      btnPakAripBar: document.getElementById('btn-pak-arip-bar'),
+      btnOpenPerlinsosGuide: document.getElementById('btn-open-perlinsos-guide'),
+      perlinsosModal: document.getElementById('perlinsos-modal'),
+      btnClosePerlinsosModal: document.getElementById('btn-close-perlinsos-modal'),
+      btnDonePerlinsosModal: document.getElementById('btn-done-perlinsos-modal'),
+      btnCopyPakAripHp: document.getElementById('btn-copy-pak-arip-hp'),
+      btnModalCopyHp: document.getElementById('btn-modal-copy-hp'),
+      toastContainer: document.getElementById('toast-container')
+    };
+
+    function showToast(message, type = 'success') {
+      try {
+        const toast = document.createElement('div');
+        const palette = type === 'success'
+          ? 'bg-emerald-900 text-white border-emerald-700'
+          : type === 'error'
+          ? 'bg-rose-900 text-white border-rose-700'
+          : 'bg-slate-900 text-white border-slate-700';
+
+        toast.className = `animate-toast pointer-events-auto flex items-center gap-2.5 px-4 py-3 rounded-xl shadow-lg border text-xs sm:text-sm font-medium ${palette}`;
+        toast.innerHTML = `
+          <span class="w-2 h-2 rounded-full ${type === 'success' ? 'bg-emerald-400' : type === 'error' ? 'bg-rose-400' : 'bg-amber-400'} shrink-0"></span>
+          <span>${escapeHtml(message)}</span>
+        `;
+        dom.toastContainer.appendChild(toast);
+
+        setTimeout(() => {
+          toast.style.opacity = '0';
+          toast.style.transform = 'translateY(8px)';
+          toast.style.transition = 'all 0.2s ease';
+          setTimeout(() => toast.remove(), 220);
+        }, 2800);
+      } catch (err) {
+        console.error('Gagal menampilkan toast:', err);
+      }
+    }
+
+    function copyToClipboard(text, label = 'Teks') {
+      try {
+        const cleanText = String(text ?? '').trim();
+        if (!cleanText) {
+          showToast(`${label} kosong, tidak dapat disalin.`, 'error');
+          return;
+        }
+
+        const textarea = document.createElement('textarea');
+        textarea.value = cleanText;
+        textarea.setAttribute('readonly', '');
+        textarea.style.position = 'fixed';
+        textarea.style.top = '-9999px';
+        textarea.style.left = '-9999px';
+        document.body.appendChild(textarea);
+        textarea.select();
+        textarea.setSelectionRange(0, textarea.value.length);
+
+        const successful = document.execCommand('copy');
+        document.body.removeChild(textarea);
+
+        if (successful) {
+          showToast(`${label} berhasil disalin: ${cleanText}`, 'success');
+        } else if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(cleanText)
+            .then(() => showToast(`${label} berhasil disalin: ${cleanText}`, 'success'))
+            .catch(() => showToast(`Gagal menyalin ${label}.`, 'error'));
+        } else {
+          showToast(`Gagal menyalin ${label}.`, 'error');
+        }
+      } catch (err) {
+        console.error('Error saat menyalin ke clipboard:', err);
+        showToast(`Terjadi kesalahan saat menyalin ${label}.`, 'error');
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function parseCSV(csvText) {
+      const rows = [];
+      let currentRow = [];
+      let currentVal = '';
+      let insideQuotes = false;
+
+      const normalizedText = String(csvText || '').replace(/
+/g, '
+').replace(//g, '
+');
+
+      for (let i = 0; i < normalizedText.length; i++) {
+        const char = normalizedText[i];
+        const nextChar = normalizedText[i + 1];
+
+        if (insideQuotes) {
+          if (char === '"' && nextChar === '"') {
+            currentVal += '"';
+            i++;
+          } else if (char === '"') {
+            insideQuotes = false;
+          } else {
+            currentVal += char;
+          }
+        } else {
+          if (char === '"') {
+            insideQuotes = true;
+          } else if (char === ',') {
+            currentRow.push(currentVal.trim());
+            currentVal = '';
+          } else if (char === '
+') {
+            currentRow.push(currentVal.trim());
+            if (currentRow.some((cell) => cell !== '')) {
+              rows.push(currentRow);
+            }
+            currentRow = [];
+            currentVal = '';
+          } else {
+            currentVal += char;
+          }
+        }
+      }
+
+      if (currentVal.length > 0 || currentRow.length > 0) {
+        currentRow.push(currentVal.trim());
+        if (currentRow.some((cell) => cell !== '')) {
+          rows.push(currentRow);
+        }
+      }
+
+      if (rows.length < 2) {
+        throw new Error('Format CSV tidak memiliki data baris atau header tidak lengkap.');
+      }
+
+      const rawHeaders = rows[0].map((h) =>
+        String(h || '')
+          .replace(/^﻿/, '')
+          .trim()
+          .toUpperCase()
+          .replace(/\s+/g, '_')
+      );
+
+      const findColIndex = (candidates) => {
+        for (const candidate of candidates) {
+          const idx = rawHeaders.indexOf(candidate);
+          if (idx !== -1) return idx;
+        }
+        return -1;
+      };
+
+      const nikIdx = findColIndex(['NIK', 'NO_NIK', 'NOMOR_NIK']);
+      const namaIdx = findColIndex(['NAMA', 'NAMA_KPM', 'NAMA_LENGKAP', 'NAMA_PENERIMA']);
+      const bankIdx = findColIndex(['BANK', 'NAMA_BANK', 'BANK_PENYALUR']);
+      const rekIdx = findColIndex(['NO_REKENING', 'NO._REKENING', 'NOMOR_REKENING', 'REKENING', 'NOREK']);
+      const desaIdx = findColIndex(['DESA', 'NAMA_DESA', 'KELURAHAN', 'DESA_KELURAHAN']);
+      const statusIdx = findColIndex(['STATUS_NOMINASI', 'STATUS', 'KETERANGAN']);
+
+      if (nikIdx === -1 || namaIdx === -1 || bankIdx === -1 || rekIdx === -1 || desaIdx === -1) {
+        throw new Error(
+          'Kolom wajib tidak lengkap. Pastikan header memiliki: NIK, NAMA, BANK, NO_REKENING, DESA.'
+        );
+      }
+
+      const records = [];
+      for (let r = 1; r < rows.length; r++) {
+        const row = rows[r];
+        const nikClean = String(row[nikIdx] ?? '').replace(/\D/g, '').trim();
+        const namaVal = String(row[namaIdx] ?? '').trim();
+        const bankVal = String(row[bankIdx] ?? '').trim();
+        const rekVal = String(row[rekIdx] ?? '').replace(/^'/, '').trim();
+        const desaVal = String(row[desaIdx] ?? '').trim();
+        const statusVal = statusIdx !== -1 ? String(row[statusIdx] ?? '').trim() : 'Siap Nominasi Perlinsos';
+
+        if (!nikClean && !namaVal && !rekVal) continue;
+
+        records.push({
+          NIK: nikClean,
+          NAMA: namaVal || '-',
+          BANK: bankVal || '-',
+          NO_REKENING: rekVal || '-',
+          DESA: desaVal || '-',
+          STATUS_NOMINASI: statusVal || 'Siap Nominasi Perlinsos'
+        });
+      }
+
+      if (records.length === 0) {
+        throw new Error('Tidak ada baris data KPM yang valid ditemukan di dalam spreadsheet.');
+      }
+
+      return records;
+    }
+
+    function buildSpreadsheetCsvUrl(inputRaw, gidRaw) {
+      const trimmed = String(inputRaw || '').trim();
+      const gid = String(gidRaw || '0').trim() || '0';
+
+      if (!trimmed) {
+        throw new Error('Silakan masukkan ID atau URL Google Spreadsheet terlebih dahulu.');
+      }
+
+      if (/^https?:\/\//i.test(trimmed)) {
+        if (
+          trimmed.includes('pub?output=csv') ||
+          trimmed.includes('output=csv') ||
+          trimmed.includes('gviz/tq') ||
+          trimmed.includes('export?format=csv') ||
+          trimmed.includes('/exec')
+        ) {
+          return trimmed;
+        }
+        const matchId = trimmed.match(/\/spreadsheets\/d\/([a-zA-Z0-9-_]+)/);
+        if (matchId && matchId[1]) {
+          const gidMatch = trimmed.match(/[#&?]gid=([0-9]+)/);
+          const effectiveGid = gidMatch ? gidMatch[1] : gid;
+          return `https://docs.google.com/spreadsheets/d/${matchId[1]}/gviz/tq?tqx=out:csv&gid=${encodeURIComponent(effectiveGid)}`;
+        }
+        return trimmed;
+      }
+
+      const cleanId = trimmed.replace(/[^a-zA-Z0-9-_]/g, '');
+      if (cleanId.length < 10) {
+        throw new Error('Format ID atau URL Google Spreadsheet tidak dikenali.');
+      }
+
+      return `https://docs.google.com/spreadsheets/d/${cleanId}/gviz/tq?tqx=out:csv&gid=${encodeURIComponent(gid)}`;
+    }
+
+    async function connectAndFetchSpreadsheet(isSilentAutoLoad = false) {
+      const rawInput = dom.spreadsheetInput.value.trim();
+      const rawGid = dom.spreadsheetGid.value.trim() || '0';
+
+      if (!rawInput) {
+        if (!isSilentAutoLoad) {
+          showToast('Masukkan ID atau URL Google Spreadsheet terlebih dahulu.', 'error');
+        }
+        return;
+      }
+
+      let csvUrl = '';
+      try {
+        csvUrl = buildSpreadsheetCsvUrl(rawInput, rawGid);
+      } catch (err) {
+        if (!isSilentAutoLoad) {
+          showToast(err.message, 'error');
+        }
+        return;
+      }
+
+      setLoadingState(true);
+      try {
+        const cacheBuster = csvUrl.includes('?') ? `&_t=${Date.now()}` : `?_t=${Date.now()}`;
+        const response = await fetch(csvUrl + cacheBuster, { cache: 'no-store' });
+
+        if (!response.ok) {
+          throw new Error(`HTTP ${response.status} — Pastikan spreadsheet dibagikan ("Anyone with the link can view") atau dipublikasikan ke CSV.`);
+        }
+
+        const csvText = await response.text();
+        if (csvText.trim().toLowerCase().startsWith('<!doctype html') || csvText.includes('<html')) {
+          throw new Error('Respons berupa halaman login HTML. Periksa izin akses publik (Viewer) pada Google Spreadsheet.');
+        }
+
+        const parsedRecords = parseCSV(csvText);
+        appState.records = parsedRecords;
+        appState.sourceType = 'connected';
+        appState.sourceLabel = 'Terhubung ke Google Spreadsheet';
+        appState.lastUpdated = new Date().toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+
+        updateConnectionUI();
+        populateFilterOptions();
+        renderResults();
+
+        if (!isSilentAutoLoad) {
+          showToast(`Berhasil memuat ${parsedRecords.length} data KPM dari Spreadsheet.`, 'success');
+        }
+      } catch (err) {
+        console.error('Gagal memuat Google Spreadsheet:', err);
+        appState.sourceType = 'error';
+        appState.sourceLabel = 'Gagal Memuat Spreadsheet';
+        updateConnectionUI(err.message);
+
+        if (!isSilentAutoLoad) {
+          showToast(`Gagal memuat spreadsheet: ${err.message}`, 'error');
+        }
+      } finally {
+        setLoadingState(false);
+      }
+    }
+
+    function useSampleDataset() {
+      appState.records = [...SAMPLE_KPM_DATA];
+      appState.sourceType = 'sample';
+      appState.sourceLabel = 'Mode Data Contoh Kec. Mojo';
+      appState.lastUpdated = null;
+      updateConnectionUI();
+      populateFilterOptions();
+      renderResults();
+      showToast('Kembali menggunakan Data Contoh Kecamatan Mojo (2026).', 'info');
+    }
+
+    function saveConnectionSettings() {
+      try {
+        const val = dom.spreadsheetInput.value.trim();
+        const gid = dom.spreadsheetGid.value.trim() || '0';
+        localStorage.setItem(STORAGE_KEY_SHEET_INPUT, val);
+        localStorage.setItem(STORAGE_KEY_SHEET_GID, gid);
+        showToast('Pengaturan koneksi spreadsheet disimpan di peramban.', 'success');
+      } catch (err) {
+        console.error('Gagal menyimpan pengaturan:', err);
+        showToast('Tidak dapat menyimpan pengaturan ke penyimpanan lokal.', 'error');
+      }
+    }
+
+    function loadSavedConnectionSettings() {
+      try {
+        const savedInput = localStorage.getItem(STORAGE_KEY_SHEET_INPUT) || '';
+        const savedGid = localStorage.getItem(STORAGE_KEY_SHEET_GID) || '0';
+        if (savedInput) dom.spreadsheetInput.value = savedInput;
+        if (savedGid) dom.spreadsheetGid.value = savedGid;
+        return Boolean(savedInput);
+      } catch (err) {
+        console.error('Gagal membaca pengaturan tersimpan:', err);
+        return false;
+      }
+    }
+
+    function setLoadingState(isLoading) {
+      dom.btnConnectSheet.disabled = isLoading;
+      dom.btnReloadData.disabled = isLoading;
+      if (isLoading) {
+        dom.reloadIcon.classList.add('animate-spin');
+        dom.btnConnectSheet.classList.add('opacity-75');
+      } else {
+        dom.reloadIcon.classList.remove('animate-spin');
+        dom.btnConnectSheet.classList.remove('opacity-75');
+      }
+    }
+
+    function updateConnectionUI(errorMessage = '') {
+      if (appState.sourceType === 'connected') {
+        dom.connectionStatusBadge.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-800 border border-emerald-200';
+        dom.connectionStatusBadge.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span><span>Terhubung</span>`;
+
+        dom.connectionDetailText.innerHTML = `Terhubung ke Google Spreadsheet (${appState.records.length} data KPM). Diperbarui pukul <strong>${escapeHtml(appState.lastUpdated || '-')}</strong>.`;
+        if (dom.sheetCollapsedSubtitle) {
+          dom.sheetCollapsedSubtitle.textContent = `Terhubung • ${appState.records.length} data KPM (${appState.lastUpdated || 'aktif'})`;
+        }
+
+        dom.pakAripStatusDot.className = 'w-1.5 h-1.5 rounded-full bg-emerald-500';
+        dom.pakAripStatusText.textContent = `Live (${appState.records.length})`;
+      } else if (appState.sourceType === 'error') {
+        dom.connectionStatusBadge.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-rose-50 text-rose-800 border border-rose-200';
+        dom.connectionStatusBadge.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span><span>Gagal</span>`;
+
+        dom.connectionDetailText.innerHTML = `<span class="text-rose-700 font-semibold">${escapeHtml(errorMessage || 'Gagal terhubung ke spreadsheet.')}</span> Data saat ini tetap ditampilkan.`;
+        if (dom.sheetCollapsedSubtitle) {
+          dom.sheetCollapsedSubtitle.textContent = 'Gagal memuat spreadsheet • ketuk untuk cek ulang';
+        }
+
+        dom.pakAripStatusDot.className = 'w-1.5 h-1.5 rounded-full bg-rose-500';
+        dom.pakAripStatusText.textContent = 'Error';
+      } else {
+        dom.connectionStatusBadge.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-50 text-amber-800 border border-amber-200';
+        dom.connectionStatusBadge.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>Contoh</span>`;
+
+        dom.connectionDetailText.innerHTML = `Menggunakan <strong>Data Contoh Kecamatan Mojo (2026)</strong>. Masukkan ID atau URL Spreadsheet publik lalu klik <strong>Hubungkan &amp; Muat</strong>.`;
+        if (dom.sheetCollapsedSubtitle) {
+          dom.sheetCollapsedSubtitle.textContent = 'Mode data contoh • ketuk untuk hubungkan Spreadsheet';
+        }
+
+        dom.pakAripStatusDot.className = 'w-1.5 h-1.5 rounded-full bg-amber-500';
+        dom.pakAripStatusText.textContent = 'Contoh';
+      }
+
+      dom.datasetCounter.textContent = `${appState.records.length} Data`;
+    }
+
+    function applyPakAripPhoto(dataUrl) {
+      const imgEl = document.getElementById('pak-arip-custom-photo');
+      const svgEl = document.getElementById('pak-arip-default-avatar');
+      if (!imgEl || !svgEl) return;
+
+      if (dataUrl) {
+        imgEl.src = dataUrl;
+        imgEl.classList.remove('hidden');
+        svgEl.classList.add('hidden');
+      } else {
+        imgEl.removeAttribute('src');
+        imgEl.classList.add('hidden');
+        svgEl.classList.remove('hidden');
+      }
+    }
+
+    function loadPakAripPhoto() {
+      try {
+        const savedPhoto = localStorage.getItem(STORAGE_KEY_PAK_ARIP_PHOTO) || '';
+        applyPakAripPhoto(savedPhoto);
+      } catch (err) {
+        console.error('Gagal memuat foto Pak Arip dari localStorage:', err);
+      }
+    }
+
+    function handlePakAripPhotoFile(file) {
+      if (!file) return;
+      if (!file.type || !file.type.startsWith('image/')) {
+        showToast('Pilih file gambar (JPG, PNG, atau WebP) untuk foto Pak Arip.', 'error');
+        return;
+      }
+
+      const reader = new FileReader();
+      reader.onload = (event) => {
+        const rawSrc = event.target?.result;
+        if (typeof rawSrc !== 'string') return;
+
+        const tempImg = new Image();
+        tempImg.onload = () => {
+          try {
+            const maxSize = 240;
+            const ratio = Math.min(maxSize / tempImg.width, maxSize / tempImg.height, 1);
+            const canvas = document.createElement('canvas');
+            canvas.width = Math.max(1, Math.round(tempImg.width * ratio));
+            canvas.height = Math.max(1, Math.round(tempImg.height * ratio));
+            const ctx = canvas.getContext('2d');
+            if (ctx) {
+              ctx.drawImage(tempImg, 0, 0, canvas.width, canvas.height);
+              const compressedDataUrl = canvas.toDataURL('image/jpeg', 0.85);
+              localStorage.setItem(STORAGE_KEY_PAK_ARIP_PHOTO, compressedDataUrl);
+              applyPakAripPhoto(compressedDataUrl);
+              showToast('Foto profil Pak Arip berhasil disimpan.', 'success');
+              return;
+            }
+          } catch (err) {
+            console.warn('Fallback ke data URL langsung:', err);
+          }
+
+          try {
+            localStorage.setItem(STORAGE_KEY_PAK_ARIP_PHOTO, rawSrc);
+            applyPakAripPhoto(rawSrc);
+            showToast('Foto profil Pak Arip berhasil diperbarui.', 'success');
+          } catch (storageErr) {
+            console.error('Gagal menyimpan foto ke localStorage:', storageErr);
+            showToast('Ukuran gambar terlalu besar untuk penyimpanan lokal.', 'error');
+          }
+        };
+        tempImg.src = rawSrc;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function resetPakAripPhoto() {
+      try {
+        localStorage.removeItem(STORAGE_KEY_PAK_ARIP_PHOTO);
+      } catch (err) {
+        console.error('Gagal menghapus foto Pak Arip:', err);
+      }
+      applyPakAripPhoto('');
+      showToast('Foto profil Pak Arip dikembalikan ke avatar bawaan.', 'info');
+    }
+
+    function populateFilterOptions() {
+      const currentDesa = dom.filterDesa.value;
+      const currentBank = dom.filterBank.value;
+
+      const desaSet = new Set();
+      const bankSet = new Set();
+
+      appState.records.forEach((item) => {
+        if (item.DESA && item.DESA !== '-') desaSet.add(item.DESA.trim());
+        if (item.BANK && item.BANK !== '-') bankSet.add(item.BANK.trim());
+      });
+
+      const sortedDesa = Array.from(desaSet).sort((a, b) => a.localeCompare(b, 'id'));
+      const sortedBank = Array.from(bankSet).sort((a, b) => a.localeCompare(b, 'id'));
+
+      dom.filterDesa.innerHTML = '<option value="">Semua Desa di Kec. Mojo</option>';
+      sortedDesa.forEach((desa) => {
+        const opt = document.createElement('option');
+        opt.value = desa;
+        opt.textContent = desa;
+        if (desa.toLowerCase() === currentDesa.toLowerCase()) opt.selected = true;
+        dom.filterDesa.appendChild(opt);
+      });
+
+      dom.filterBank.innerHTML = '<option value="">Semua Bank</option>';
+      sortedBank.forEach((bank) => {
+        const opt = document.createElement('option');
+        opt.value = bank;
+        opt.textContent = bank;
+        if (bank.toLowerCase() === currentBank.toLowerCase()) opt.selected = true;
+        dom.filterBank.appendChild(opt);
+      });
+
+      appState.filterDesa = dom.filterDesa.value;
+      appState.filterBank = dom.filterBank.value;
+    }
+
+    function getFilteredRecords() {
+      const nikQuery = String(appState.searchNik || '').replace(/\D/g, '').trim();
+      const desaQuery = String(appState.filterDesa || '').trim().toLowerCase();
+      const bankQuery = String(appState.filterBank || '').trim().toLowerCase();
+
+      return appState.records.filter((item) => {
+        const itemNik = String(item.NIK || '').replace(/\D/g, '');
+        const itemDesa = String(item.DESA || '').trim().toLowerCase();
+        const itemBank = String(item.BANK || '').trim().toLowerCase();
+
+        const matchesNik = !nikQuery || itemNik.includes(nikQuery);
+        const matchesDesa = !desaQuery || itemDesa === desaQuery;
+        const matchesBank = !bankQuery || itemBank === bankQuery;
+
+        return matchesNik && matchesDesa && matchesBank;
+      });
+    }
+
+    function renderResults() {
+      const filtered = getFilteredRecords();
+      const nikQuery = String(appState.searchNik || '').replace(/\D/g, '').trim();
+
+      if (nikQuery.length > 0 && nikQuery.length < 16) {
+        const remaining = 16 - nikQuery.length;
+        dom.resultsSummary.innerHTML = `NIK baru terisi <strong>${nikQuery.length}/16</strong> digit (kurang <strong>${remaining}</strong> digit lagi). Menampilkan kecocokan awal (<strong>${filtered.length}</strong> data).`;
+      } else if (!nikQuery && !appState.filterDesa && !appState.filterBank) {
+        dom.resultsSummary.innerHTML = `Masukkan <strong>16 digit NIK</strong> pada kolom pencarian untuk menampilkan <strong>NAMA :</strong>, <strong>BANK :</strong>, <strong>NO REKENING :</strong>, dan <strong>NAMA DESA :</strong>.`;
+      } else {
+        const parts = [];
+        if (nikQuery) parts.push(`NIK <strong>${escapeHtml(nikQuery)}</strong>`);
+        if (appState.filterDesa) parts.push(`Desa <strong>${escapeHtml(appState.filterDesa)}</strong>`);
+        if (appState.filterBank) parts.push(`Bank <strong>${escapeHtml(appState.filterBank)}</strong>`);
+        dom.resultsSummary.innerHTML = `Ditemukan <strong>${filtered.length}</strong> data KPM untuk ${parts.join(' • ')}.`;
+      }
+
+      if (filtered.length === 0) {
+        const pesanNikBelumDitemukan = nikQuery.length === 16
+          ? `NIK <strong>${escapeHtml(nikQuery)}</strong> belum ditemukan pada data KPM Kecamatan Mojo saat ini.`
+          : nikQuery.length > 0
+          ? `NIK <strong>${escapeHtml(nikQuery)}</strong> belum 16 digit atau belum ditemukan pada data KPM.`
+          : 'Data KPM tidak ditemukan untuk filter yang dipilih.';
+
+        dom.resultsContainer.innerHTML = `
+          <div class="rounded-2xl border border-dashed border-slate-300 bg-slate-50/70 p-6 text-center">
+            <div class="w-11 h-11 rounded-2xl bg-slate-200/80 text-slate-500 flex items-center justify-center mx-auto mb-2.5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h3 class="text-sm font-extrabold text-slate-800">NIK Belum Ditemukan</h3>
+            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+              ${pesanNikBelumDitemukan}
+            </p>
+            <p class="text-[11px] text-slate-500 mt-1.5">
+              Coba periksa kembali 16 digit NIK, sinkronkan Google Spreadsheet, atau hubungi <strong>Pak Arip</strong>.
+            </p>
+            <button
+              type="button"
+              id="btn-empty-reset"
+              class="mt-3.5 inline-flex items-center gap-1.5 rounded-xl bg-white hover:bg-slate-100 text-slate-700 font-semibold px-4 py-2 text-xs border border-slate-300 transition cursor-pointer"
+            >
+              Reset Pencarian
+            </button>
+          </div>
+        `;
+
+        const emptyResetBtn = document.getElementById('btn-empty-reset');
+        if (emptyResetBtn) {
+          emptyResetBtn.addEventListener('click', resetSearchFilters);
+        }
+        return;
+      }
+
+      dom.resultsContainer.innerHTML = filtered.map((item, idx) => {
+        const nikSafe = escapeHtml(item.NIK);
+        const namaSafe = escapeHtml(item.NAMA);
+        const bankSafe = escapeHtml(item.BANK);
+        const rekSafe = escapeHtml(item.NO_REKENING);
+        const desaSafe = escapeHtml(item.DESA);
+        const statusSafe = escapeHtml(item.STATUS_NOMINASI || 'Siap Nominasi Perlinsos');
+
+        return `
+          <article class="rounded-2xl border border-emerald-200/90 bg-gradient-to-br from-white to-emerald-50/35 p-3.5 shadow-2xs space-y-2.5">
+            <div class="flex items-center justify-between gap-2 pb-2 border-b border-slate-100">
+              <div class="flex items-center gap-1.5 min-w-0">
+                <span class="text-[11px] font-bold text-slate-400">#${idx + 1}</span>
+                <span class="text-[11px] font-mono font-semibold text-slate-600 truncate">NIK: ${nikSafe}</span>
+              </div>
+              <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200/80 text-[10px] font-semibold shrink-0">
+                ${statusSafe}
+              </span>
+            </div>
+
+            <div class="rounded-xl bg-white border border-slate-200/90 divide-y divide-slate-100 text-xs sm:text-sm">
+              <div class="px-3 py-2 flex items-baseline justify-between gap-2">
+                <span class="font-extrabold text-slate-500 uppercase tracking-wide text-[11px] shrink-0">NAMA :</span>
+                <span class="font-extrabold text-slate-900 text-right break-words">${namaSafe}</span>
+              </div>
+
+              <div class="px-3 py-2 flex items-baseline justify-between gap-2">
+                <span class="font-extrabold text-slate-500 uppercase tracking-wide text-[11px] shrink-0">BANK :</span>
+                <span class="font-bold text-slate-900 text-right break-words">${bankSafe}</span>
+              </div>
+
+              <div class="px-3 py-2 flex items-baseline justify-between gap-2 bg-emerald-50/50">
+                <span class="font-extrabold text-emerald-800 uppercase tracking-wide text-[11px] shrink-0">NO REKENING :</span>
+                <span class="font-mono font-extrabold text-emerald-950 text-sm sm:text-base tracking-wider text-right break-all">${rekSafe}</span>
+              </div>
+
+              <div class="px-3 py-2 flex items-baseline justify-between gap-2">
+                <span class="font-extrabold text-slate-500 uppercase tracking-wide text-[11px] shrink-0">NAMA DESA :</span>
+                <span class="font-bold text-emerald-900 text-right break-words">${desaSafe}</span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2 pt-0.5">
+              <button
+                type="button"
+                data-copy-nik="${nikSafe}"
+                class="btn-copy-nik inline-flex items-center justify-center gap-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 active:bg-slate-300 text-slate-800 font-bold px-3 py-2.5 text-xs border border-slate-200 transition cursor-pointer"
+              >
+                <svg class="w-3.5 h-3.5 text-slate-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                <span>Salin NIK</span>
+              </button>
+
+              <button
+                type="button"
+                data-copy-rek="${rekSafe}"
+                class="btn-copy-rek inline-flex items-center justify-center gap-1.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 active:bg-emerald-900 text-white font-bold px-3 py-2.5 text-xs shadow-2xs transition cursor-pointer"
+              >
+                <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+                </svg>
+                <span>Salin No. Rekening</span>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      dom.resultsContainer.querySelectorAll('.btn-copy-nik').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          copyToClipboard(btn.getAttribute('data-copy-nik'), 'NIK');
+        });
+      });
+
+      dom.resultsContainer.querySelectorAll('.btn-copy-rek').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          copyToClipboard(btn.getAttribute('data-copy-rek'), 'No. Rekening');
+        });
+      });
+    }
+
+    function updateNikBadge() {
+      const digitsOnly = dom.nikInput.value.replace(/\D/g, '');
+      dom.nikInput.value = digitsOnly;
+      dom.nikDigitBadge.textContent = `${digitsOnly.length} / 16 digit`;
+      dom.nikDigitBadge.className = digitsOnly.length === 16
+        ? 'text-xs font-bold text-emerald-700'
+        : 'text-xs font-medium text-slate-400';
+
+      if (digitsOnly.length > 0) {
+        dom.clearNikBtn.classList.remove('hidden');
+      } else {
+        dom.clearNikBtn.classList.add('hidden');
+      }
+    }
+
+    function resetSearchFilters() {
+      dom.nikInput.value = '';
+      dom.filterDesa.value = '';
+      dom.filterBank.value = '';
+      appState.searchNik = '';
+      appState.filterDesa = '';
+      appState.filterBank = '';
+      updateNikBadge();
+      renderResults();
+      showToast('Pencarian dan filter direset.', 'info');
+    }
+
+    function bindEvents() {
+      dom.nikInput.addEventListener('input', () => {
+        updateNikBadge();
+        appState.searchNik = dom.nikInput.value.trim();
+        renderResults();
+      });
+
+      dom.clearNikBtn.addEventListener('click', () => {
+        dom.nikInput.value = '';
+        appState.searchNik = '';
+        updateNikBadge();
+        renderResults();
+        dom.nikInput.focus();
+      });
+
+      dom.searchForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        updateNikBadge();
+        appState.searchNik = dom.nikInput.value.trim();
+        renderResults();
+      });
+
+      dom.filterDesa.addEventListener('change', () => {
+        appState.filterDesa = dom.filterDesa.value;
+        renderResults();
+      });
+
+      dom.filterBank.addEventListener('change', () => {
+        appState.filterBank = dom.filterBank.value;
+        renderResults();
+      });
+
+      dom.btnResetSearch.addEventListener('click', resetSearchFilters);
+
+      document.querySelectorAll('.sample-nik-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const sampleNik = btn.getAttribute('data-sample-nik') || '';
+          dom.nikInput.value = sampleNik;
+          appState.searchNik = sampleNik;
+          updateNikBadge();
+          renderResults();
+          showToast(`Mencari contoh NIK ${sampleNik}`, 'info');
+        });
+      });
+
+      dom.btnConnectSheet.addEventListener('click', () => {
+        connectAndFetchSpreadsheet(false);
+      });
+
+      dom.btnSaveConnection.addEventListener('click', saveConnectionSettings);
+
+      dom.btnReloadData.addEventListener('click', () => {
+        if (dom.spreadsheetInput.value.trim()) {
+          connectAndFetchSpreadsheet(false);
+        } else {
+          useSampleDataset();
+        }
+      });
+
+      dom.btnUseSample.addEventListener('click', useSampleDataset);
+
+      dom.toggleSheetPanelBtn.addEventListener('click', () => {
+        const isHidden = dom.spreadsheetPanelBody.classList.contains('hidden');
+        dom.spreadsheetPanelBody.classList.toggle('hidden');
+        dom.toggleSheetPanelBtn.setAttribute('aria-expanded', String(isHidden));
+        dom.toggleSheetPanelIcon.style.transform = isHidden ? 'rotate(180deg)' : 'rotate(0deg)';
+      });
+
+      dom.toggleGuideBtn.addEventListener('click', () => {
+        const isHidden = dom.guideContent.classList.contains('hidden');
+        dom.guideContent.classList.toggle('hidden');
+        dom.toggleGuideIcon.style.transform = isHidden ? 'rotate(180deg)' : 'rotate(0deg)';
+      });
+
+      dom.btnCopyGas.addEventListener('click', () => {
+        const gasCode = dom.gasCodeBlock ? dom.gasCodeBlock.innerText : '';
+        copyToClipboard(gasCode, 'Kode Google Apps Script');
+      });
+
+      const openModal = () => {
+        dom.perlinsosModal.classList.remove('hidden');
+        dom.perlinsosModal.classList.add('flex');
+      };
+      const closeModal = () => {
+        dom.perlinsosModal.classList.add('hidden');
+        dom.perlinsosModal.classList.remove('flex');
+      };
+
+      dom.btnPakAripBar.addEventListener('click', openModal);
+      dom.btnOpenPerlinsosGuide.addEventListener('click', openModal);
+      dom.btnClosePerlinsosModal.addEventListener('click', closeModal);
+      dom.btnDonePerlinsosModal.addEventListener('click', closeModal);
+      if (dom.btnCopyPakAripHp) {
+        dom.btnCopyPakAripHp.addEventListener('click', () => {
+          copyToClipboard(PAK_ARIP_PHONE_RAW, 'No. HP Pak Arip');
+        });
+      }
+      if (dom.btnModalCopyHp) {
+        dom.btnModalCopyHp.addEventListener('click', () => {
+          copyToClipboard(PAK_ARIP_PHONE_DISPLAY, 'No. HP Pak Arip');
+        });
+      }
+      dom.perlinsosModal.addEventListener('click', (e) => {
+        if (e.target === dom.perlinsosModal) {
+          closeModal();
+        }
+      });
+
+      const photoInput = document.getElementById('pak-arip-photo-input');
+      const btnChangePhoto = document.getElementById('btn-change-pak-arip-photo');
+      const btnModalUploadPhoto = document.getElementById('btn-modal-upload-photo');
+      const btnModalResetPhoto = document.getElementById('btn-modal-reset-photo');
+
+      if (btnChangePhoto && photoInput) {
+        btnChangePhoto.addEventListener('click', () => photoInput.click());
+      }
+      if (btnModalUploadPhoto && photoInput) {
+        btnModalUploadPhoto.addEventListener('click', () => photoInput.click());
+      }
+      if (photoInput) {
+        photoInput.addEventListener('change', (e) => {
+          const selectedFile = e.target.files?.[0];
+          if (selectedFile) {
+            handlePakAripPhotoFile(selectedFile);
+            e.target.value = '';
+          }
+        });
+      }
+      if (btnModalResetPhoto) {
+        btnModalResetPhoto.addEventListener('click', resetPakAripPhoto);
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      loadPakAripPhoto();
+      bindEvents();
+      updateNikBadge();
+      updateConnectionUI();
+      populateFilterOptions();
+      renderResults();
+
+      const hasSavedConnection = loadSavedConnectionSettings();
+      if (hasSavedConnection && dom.spreadsheetInput.value.trim()) {
+        connectAndFetchSpreadsheet(true);
+      }
+    });
+  </script>
+</body>
+</html>
