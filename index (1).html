@@ -1,0 +1,2223 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CEK NOMOR REKENING BANSOS 2026 UNTUK PENGISIAN NOMINASI REKENING PADA PORTAL PERLINSOS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --emerald-950: #022c22;
+      --emerald-900: #064e3b;
+      --emerald-800: #065f46;
+      --emerald-700: #047857;
+      --emerald-600: #059669;
+      --emerald-500: #10b981;
+      --emerald-400: #34d399;
+      --emerald-300: #6ee7b7;
+      --emerald-200: #a7f3d0;
+      --emerald-100: #d1fae5;
+      --emerald-50:  #ecfdf5;
+
+      --teal-800: #115e59;
+      --teal-200: #99f6e4;
+      --teal-50:  #f0fdfa;
+
+      --slate-900: #0f172a;
+      --slate-800: #1e293b;
+      --slate-700: #334155;
+      --slate-600: #475569;
+      --slate-500: #64748b;
+      --slate-400: #94a3b8;
+      --slate-300: #cbd5e1;
+      --slate-200: #e2e8f0;
+      --slate-100: #f1f5f9;
+      --slate-50:  #f8fafc;
+
+      --amber-950: #451a03;
+      --amber-900: #78350f;
+      --amber-800: #92400e;
+      --amber-700: #b45309;
+      --amber-500: #f59e0b;
+      --amber-300: #fcd34d;
+      --amber-200: #fde68a;
+      --amber-100: #fef3c7;
+      --amber-50:  #fffbeb;
+
+      --rose-900: #881337;
+      --rose-800: #9f1239;
+      --rose-700: #be123c;
+      --rose-500: #f43f5e;
+      --rose-200: #fecdd3;
+      --rose-50:  #fff1f2;
+
+      --white: #ffffff;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--slate-100);
+      color: var(--slate-800);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select {
+      font-family: inherit;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 36rem;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .site-header {
+      background: linear-gradient(90deg, var(--emerald-900) 0%, var(--teal-800) 50%, var(--emerald-900) 100%);
+      color: var(--white);
+      border-bottom: 1px solid rgba(4, 120, 87, 0.65);
+      box-shadow: 0 4px 12px rgba(2, 44, 34, 0.15);
+    }
+
+    .site-header .container {
+      padding: 1.125rem 1rem 1.375rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .header-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      align-self: flex-start;
+      background: rgba(2, 44, 34, 0.65);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      color: var(--emerald-200);
+      font-size: 0.6875rem;
+      font-weight: 700;
+      padding: 0.25rem 0.65rem;
+      border-radius: 9999px;
+      letter-spacing: 0.02em;
+    }
+
+    .pulse-dot {
+      width: 0.5rem;
+      height: 0.5rem;
+      border-radius: 9999px;
+      background: var(--emerald-400);
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+
+    .header-title {
+      margin: 0;
+      font-size: 1.0625rem;
+      font-weight: 800;
+      line-height: 1.35;
+      text-transform: uppercase;
+      letter-spacing: -0.01em;
+    }
+
+    .header-subtitle {
+      margin: 0;
+      font-size: 0.78rem;
+      color: rgba(209, 250, 229, 0.92);
+      line-height: 1.45;
+    }
+
+    /* Sticky Bar Pak Arip */
+    .sticky-bar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--emerald-200);
+      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.05);
+    }
+
+    .sticky-bar .container {
+      padding: 0.5rem 0.875rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .profile-trigger {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      flex: 1;
+      min-width: 0;
+      background: transparent;
+      border: 0;
+      padding: 0.25rem;
+      margin-left: -0.25rem;
+      border-radius: 0.75rem;
+      text-align: left;
+      cursor: pointer;
+      transition: background-color 0.15s;
+    }
+
+    .profile-trigger:hover {
+      background: var(--emerald-50);
+    }
+
+    .avatar-box {
+      width: 2.75rem;
+      height: 2.75rem;
+      border-radius: 0.75rem;
+      background: linear-gradient(180deg, var(--amber-50), var(--emerald-100));
+      border: 1px solid var(--emerald-300);
+      padding: 2px;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .avatar-box img,
+    .avatar-box svg {
+      width: 100%;
+      height: 100%;
+      border-radius: 10px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .profile-info {
+      min-width: 0;
+    }
+
+    .profile-row {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+    }
+
+    .profile-name {
+      font-size: 0.875rem;
+      font-weight: 800;
+      color: var(--slate-900);
+    }
+
+    .phone-pill {
+      display: inline-flex;
+      align-items: center;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.6875rem;
+      font-weight: 700;
+      background: var(--slate-900);
+      color: var(--emerald-300);
+      padding: 0.125rem 0.5rem;
+      border-radius: 0.375rem;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      font-size: 0.625rem;
+      font-weight: 700;
+      background: var(--emerald-100);
+      color: var(--emerald-800);
+      padding: 0.125rem 0.45rem;
+      border-radius: 0.375rem;
+    }
+
+    .status-dot {
+      width: 0.375rem;
+      height: 0.375rem;
+      border-radius: 9999px;
+      background: var(--amber-500);
+    }
+
+    .status-dot.connected { background: var(--emerald-500); }
+    .status-dot.error { background: var(--rose-500); }
+
+    .profile-sub {
+      margin: 0.1rem 0 0;
+      font-size: 0.6875rem;
+      color: var(--slate-500);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .bar-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.375rem;
+      flex-shrink: 0;
+    }
+
+    /* Main Content */
+    .main-content {
+      flex: 1;
+      padding: 1rem 0.875rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: 1rem;
+      padding: 1rem;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+
+    .card-emerald {
+      border-color: var(--emerald-200);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: 0.975rem;
+      font-weight: 800;
+      color: var(--slate-900);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .icon-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.75rem;
+      height: 1.75rem;
+      border-radius: 0.5rem;
+      background: var(--emerald-100);
+      color: var(--emerald-700);
+      flex-shrink: 0;
+    }
+
+    .icon-badge-amber {
+      background: var(--amber-100);
+      color: var(--amber-700);
+    }
+
+    .counter-pill {
+      font-size: 0.6875rem;
+      font-weight: 700;
+      background: var(--slate-100);
+      color: var(--slate-700);
+      padding: 0.25rem 0.65rem;
+      border-radius: 9999px;
+      flex-shrink: 0;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      font-size: 0.8125rem;
+      font-weight: 700;
+      border-radius: 0.75rem;
+      padding: 0.625rem 0.875rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.15s, border-color 0.15s, transform 0.08s;
+      line-height: 1.2;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn:disabled {
+      opacity: 0.7;
+      cursor: not-allowed;
+    }
+
+    .btn-sm {
+      font-size: 0.75rem;
+      padding: 0.5rem 0.7rem;
+    }
+
+    .btn-lg {
+      padding: 0.85rem 1rem;
+      font-size: 0.875rem;
+    }
+
+    .btn-primary {
+      background: var(--emerald-700);
+      color: var(--white);
+      box-shadow: 0 1px 2px rgba(6, 78, 59, 0.18);
+    }
+
+    .btn-primary:hover { background: var(--emerald-800); }
+
+    .btn-wa {
+      background: var(--emerald-600);
+      color: var(--white);
+    }
+
+    .btn-wa:hover { background: var(--emerald-700); }
+
+    .btn-dark {
+      background: var(--slate-800);
+      color: var(--white);
+    }
+
+    .btn-dark:hover { background: var(--slate-900); }
+
+    .btn-secondary {
+      background: var(--slate-100);
+      color: var(--slate-700);
+      border-color: var(--slate-200);
+    }
+
+    .btn-secondary:hover { background: var(--slate-200); }
+
+    .btn-amber {
+      background: var(--amber-50);
+      color: var(--amber-900);
+      border-color: var(--amber-300);
+    }
+
+    .btn-amber:hover { background: var(--amber-100); }
+
+    /* Contact Card */
+    .contact-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem;
+    }
+
+    .contact-identity {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      min-width: 0;
+    }
+
+    .pa-box {
+      width: 2.5rem;
+      height: 2.5rem;
+      border-radius: 0.75rem;
+      background: var(--emerald-100);
+      color: var(--emerald-800);
+      border: 1px solid var(--emerald-200);
+      font-weight: 800;
+      font-size: 0.75rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-label {
+      font-size: 0.6875rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--emerald-800);
+    }
+
+    .contact-phone {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.875rem;
+      font-weight: 800;
+      color: var(--slate-900);
+      margin-top: 0.1rem;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.5rem;
+    }
+
+    .grid-search-actions {
+      display: grid;
+      grid-template-columns: 3fr 1fr;
+      gap: 0.5rem;
+    }
+
+    .grid-sheet-gid {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 0.5rem;
+      align-items: end;
+    }
+
+    .contact-actions {
+      margin-top: 0.65rem;
+      padding-top: 0.65rem;
+      border-top: 1px solid var(--slate-100);
+    }
+
+    /* Form */
+    .form-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .label-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 0.3rem;
+    }
+
+    .field-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--slate-600);
+    }
+
+    .field-label-plain {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--slate-700);
+      margin-bottom: 0.3rem;
+    }
+
+    .digit-badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--slate-400);
+    }
+
+    .digit-badge.complete {
+      color: var(--emerald-700);
+      font-weight: 700;
+    }
+
+    .input-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .nik-input {
+      width: 100%;
+      border: 2px solid var(--slate-300);
+      background: var(--slate-50);
+      color: var(--slate-900);
+      border-radius: 0.75rem;
+      padding: 0.85rem 2.75rem 0.85rem 0.9rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      outline: none;
+      transition: border-color 0.15s, background-color 0.15s, box-shadow 0.15s;
+    }
+
+    .nik-input::placeholder {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-weight: 400;
+      font-size: 0.875rem;
+      letter-spacing: 0;
+      color: var(--slate-400);
+    }
+
+    .nik-input:focus {
+      background: var(--white);
+      border-color: var(--emerald-600);
+      box-shadow: 0 0 0 4px rgba(5, 150, 105, 0.14);
+    }
+
+    .clear-btn {
+      position: absolute;
+      right: 0.6rem;
+      width: 2rem;
+      height: 2rem;
+      border-radius: 0.5rem;
+      border: 0;
+      background: var(--slate-200);
+      color: var(--slate-700);
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .clear-btn:hover { background: var(--slate-300); }
+
+    .text-input,
+    .select-input {
+      width: 100%;
+      border: 1px solid var(--slate-300);
+      background: var(--white);
+      color: var(--slate-800);
+      border-radius: 0.75rem;
+      padding: 0.625rem 0.75rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      outline: none;
+    }
+
+    .text-input {
+      background: var(--slate-50);
+      font-weight: 500;
+    }
+
+    .text-input:focus,
+    .select-input:focus {
+      background: var(--white);
+      border-color: var(--emerald-600);
+      box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.12);
+    }
+
+    .sample-row {
+      margin-top: 0.75rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--slate-100);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      overflow-x: auto;
+      padding-bottom: 0.15rem;
+      font-size: 0.6875rem;
+    }
+
+    .sample-label {
+      font-weight: 700;
+      color: var(--slate-500);
+      flex-shrink: 0;
+    }
+
+    .sample-nik-btn {
+      flex-shrink: 0;
+      border: 1px solid var(--emerald-200);
+      background: var(--emerald-50);
+      color: var(--emerald-800);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-weight: 600;
+      font-size: 0.6875rem;
+      padding: 0.3rem 0.6rem;
+      border-radius: 0.5rem;
+      cursor: pointer;
+    }
+
+    .sample-nik-btn:hover { background: var(--emerald-100); }
+
+    /* Results */
+    .results-head {
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--slate-100);
+    }
+
+    .results-summary {
+      margin: 0.25rem 0 0;
+      font-size: 0.75rem;
+      color: var(--slate-500);
+      line-height: 1.45;
+    }
+
+    .results-list {
+      margin-top: 0.875rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .kpm-card {
+      border: 1px solid var(--emerald-200);
+      border-radius: 1rem;
+      background: linear-gradient(135deg, var(--white) 0%, rgba(236, 253, 245, 0.45) 100%);
+      padding: 0.875rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .kpm-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--slate-100);
+    }
+
+    .kpm-nik-group {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      min-width: 0;
+      font-size: 0.6875rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      color: var(--slate-600);
+    }
+
+    .kpm-index {
+      color: var(--slate-400);
+      font-weight: 700;
+    }
+
+    .kpm-status {
+      font-size: 0.625rem;
+      font-weight: 700;
+      background: var(--teal-50);
+      color: var(--teal-800);
+      border: 1px solid var(--teal-200);
+      padding: 0.2rem 0.5rem;
+      border-radius: 9999px;
+      flex-shrink: 0;
+    }
+
+    .kpm-table {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: 0.75rem;
+      overflow: hidden;
+    }
+
+    .kpm-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding: 0.5rem 0.75rem;
+      border-bottom: 1px solid var(--slate-100);
+      font-size: 0.8125rem;
+    }
+
+    .kpm-row:last-child { border-bottom: 0; }
+
+    .kpm-row.highlight {
+      background: rgba(236, 253, 245, 0.65);
+    }
+
+    .kpm-key {
+      font-size: 0.6875rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--slate-500);
+      flex-shrink: 0;
+    }
+
+    .kpm-row.highlight .kpm-key {
+      color: var(--emerald-800);
+    }
+
+    .kpm-val {
+      font-weight: 800;
+      color: var(--slate-900);
+      text-align: right;
+      word-break: break-word;
+    }
+
+    .kpm-val.rek {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      color: var(--emerald-950);
+      font-size: 0.9375rem;
+      letter-spacing: 0.04em;
+    }
+
+    .kpm-val.desa {
+      color: var(--emerald-900);
+    }
+
+    .empty-state {
+      border: 1px dashed var(--slate-300);
+      background: var(--slate-50);
+      border-radius: 1rem;
+      padding: 1.5rem 1rem;
+      text-align: center;
+    }
+
+    .empty-icon {
+      width: 2.75rem;
+      height: 2.75rem;
+      border-radius: 0.875rem;
+      background: var(--slate-200);
+      color: var(--slate-500);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 0.65rem;
+    }
+
+    .empty-title {
+      margin: 0;
+      font-size: 0.875rem;
+      font-weight: 800;
+      color: var(--slate-800);
+    }
+
+    .empty-desc {
+      margin: 0.35rem 0 0;
+      font-size: 0.75rem;
+      color: var(--slate-600);
+      line-height: 1.5;
+    }
+
+    /* Accordion Spreadsheet */
+    .accordion-card {
+      padding: 0;
+      overflow: hidden;
+    }
+
+    .accordion-toggle {
+      width: 100%;
+      padding: 1rem;
+      background: var(--white);
+      border: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .accordion-toggle:hover { background: var(--slate-50); }
+
+    .accordion-left {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      min-width: 0;
+    }
+
+    .accordion-sub {
+      margin: 0.1rem 0 0;
+      font-size: 0.6875rem;
+      color: var(--slate-500);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .accordion-right {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      flex-shrink: 0;
+    }
+
+    .conn-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 9999px;
+      font-size: 0.6875rem;
+      font-weight: 700;
+      background: var(--amber-50);
+      color: var(--amber-800);
+      border: 1px solid var(--amber-200);
+    }
+
+    .conn-badge.connected {
+      background: var(--emerald-50);
+      color: var(--emerald-800);
+      border-color: var(--emerald-200);
+    }
+
+    .conn-badge.error {
+      background: var(--rose-50);
+      color: var(--rose-800);
+      border-color: var(--rose-200);
+    }
+
+    .chevron {
+      color: var(--slate-400);
+      transition: transform 0.2s;
+    }
+
+    .accordion-body {
+      padding: 0.25rem 1rem 1rem;
+      border-top: 1px solid var(--slate-100);
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .info-box {
+      border-radius: 0.75rem;
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      padding: 0.75rem;
+      font-size: 0.75rem;
+      color: var(--slate-600);
+      line-height: 1.5;
+    }
+
+    .sub-accordion {
+      border: 1px solid var(--slate-200);
+      border-radius: 0.75rem;
+      overflow: hidden;
+    }
+
+    .sub-accordion-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.65rem 0.875rem;
+      background: var(--slate-50);
+      border: 0;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--slate-800);
+      cursor: pointer;
+    }
+
+    .sub-accordion-body {
+      padding: 0.875rem;
+      border-top: 1px solid var(--slate-200);
+      background: var(--white);
+      font-size: 0.75rem;
+      color: var(--slate-600);
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.6875rem;
+    }
+
+    .chip {
+      padding: 0.2rem 0.5rem;
+      border-radius: 0.375rem;
+      background: var(--emerald-50);
+      color: var(--emerald-800);
+      border: 1px solid var(--emerald-200);
+      font-weight: 600;
+    }
+
+    .code-block {
+      margin: 0.35rem 0 0;
+      background: var(--slate-900);
+      color: var(--emerald-200);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.6875rem;
+      padding: 0.75rem;
+      border-radius: 0.75rem;
+      overflow-x: auto;
+      line-height: 1.5;
+    }
+
+    /* Privacy Notice */
+    .privacy-card {
+      background: var(--amber-50);
+      border: 1px solid var(--amber-200);
+      border-radius: 1rem;
+      padding: 0.875rem;
+      font-size: 0.75rem;
+      color: var(--amber-950);
+      line-height: 1.5;
+    }
+
+    .privacy-card p { margin: 0; }
+    .privacy-title { font-weight: 700; margin-bottom: 0.2rem !important; }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: rgba(15, 23, 42, 0.6);
+      backdrop-filter: blur(4px);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 0;
+    }
+
+    @media (min-width: 640px) {
+      .modal-backdrop {
+        align-items: center;
+        padding: 1rem;
+      }
+      .header-title {
+        font-size: 1.25rem;
+      }
+    }
+
+    .modal-panel {
+      background: var(--white);
+      width: 100%;
+      max-width: 28rem;
+      border-radius: 1.5rem 1.5rem 0 0;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.3);
+      animation: fadeSlideUp 0.22s ease-out;
+    }
+
+    @media (min-width: 640px) {
+      .modal-panel { border-radius: 1rem; }
+    }
+
+    .modal-header {
+      background: var(--emerald-800);
+      color: var(--white);
+      padding: 1rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .modal-title {
+      margin: 0;
+      font-size: 0.95rem;
+      font-weight: 700;
+    }
+
+    .modal-sub {
+      margin: 0.1rem 0 0;
+      font-size: 0.72rem;
+      color: var(--emerald-100);
+    }
+
+    .modal-close {
+      background: transparent;
+      border: 0;
+      color: var(--emerald-100);
+      padding: 0.35rem;
+      border-radius: 0.5rem;
+      cursor: pointer;
+    }
+
+    .modal-close:hover {
+      background: rgba(255, 255, 255, 0.12);
+      color: var(--white);
+    }
+
+    .modal-body {
+      padding: 1.25rem;
+      max-height: 70vh;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      font-size: 0.8rem;
+      color: var(--slate-700);
+      line-height: 1.5;
+    }
+
+    .modal-quote {
+      background: var(--emerald-50);
+      border: 1px solid var(--emerald-200);
+      color: var(--emerald-950);
+      padding: 0.75rem;
+      border-radius: 0.75rem;
+      font-size: 0.75rem;
+    }
+
+    .modal-row-box {
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: 0.75rem;
+      padding: 0.75rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .step-item {
+      display: flex;
+      gap: 0.65rem;
+      align-items: flex-start;
+    }
+
+    .step-num {
+      width: 1.5rem;
+      height: 1.5rem;
+      border-radius: 9999px;
+      background: var(--emerald-100);
+      color: var(--emerald-800);
+      font-weight: 800;
+      font-size: 0.75rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 0.1rem;
+    }
+
+    .step-item p { margin: 0; }
+
+    .modal-footer {
+      background: var(--slate-50);
+      border-top: 1px solid var(--slate-100);
+      padding: 0.875rem 1.25rem;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--white);
+      border-top: 1px solid var(--slate-200);
+      padding: 1.25rem 1rem;
+      margin-top: auto;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 0.35rem;
+      font-size: 0.6875rem;
+      color: var(--slate-500);
+    }
+
+    .teras-badge {
+      display: inline-flex;
+      padding: 0.25rem 0.8rem;
+      border-radius: 9999px;
+      background: var(--emerald-50);
+      color: var(--emerald-900);
+      border: 1px solid var(--emerald-200);
+      font-size: 0.75rem;
+      font-weight: 800;
+    }
+
+    .footer-inner p { margin: 0; }
+
+    /* Toast */
+    .toast-container {
+      position: fixed;
+      bottom: 1rem;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 60;
+      width: 100%;
+      max-width: 24rem;
+      padding: 0 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      pointer-events: none;
+    }
+
+    @media (min-width: 640px) {
+      .toast-container {
+        left: auto;
+        right: 1.25rem;
+        transform: none;
+        padding: 0;
+      }
+    }
+
+    .toast {
+      pointer-events: auto;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.75rem 1rem;
+      border-radius: 0.75rem;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--white);
+      background: var(--slate-900);
+      border: 1px solid var(--slate-700);
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.25);
+      animation: fadeSlideUp 0.22s ease-out;
+    }
+
+    .toast.success {
+      background: var(--emerald-900);
+      border-color: var(--emerald-700);
+    }
+
+    .toast.error {
+      background: var(--rose-900);
+      border-color: var(--rose-700);
+    }
+
+    .toast-dot {
+      width: 0.5rem;
+      height: 0.5rem;
+      border-radius: 9999px;
+      flex-shrink: 0;
+      background: var(--amber-400, #fbbf24);
+    }
+
+    .toast.success .toast-dot { background: var(--emerald-400); }
+    .toast.error .toast-dot { background: var(--rose-400, #fb7185); }
+
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .spin {
+      animation: spin 0.9s linear infinite;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Toast Notifikasi -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Header Utama -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-badge">
+        <span class="pulse-dot"></span>
+        <span>KEC. MOJO • BANSOS 2026</span>
+      </div>
+      <h1 class="header-title">
+        CEK NOMOR REKENING BANSOS 2026 UNTUK PENGISIAN NOMINASI REKENING PADA PORTAL PERLINSOS
+      </h1>
+      <p class="header-subtitle">
+        Mesin pencari NIK KPM Kecamatan Mojo untuk verifikasi Nama, Bank, No. Rekening, dan Desa.
+      </p>
+    </div>
+  </header>
+
+  <!-- Bar Profil Pak Arip -->
+  <div class="sticky-bar">
+    <div class="container">
+      <button type="button" id="btn-pak-arip-bar" class="profile-trigger" title="Lihat info & panduan Pak Arip">
+        <div class="avatar-box">
+          <img id="pak-arip-custom-photo" alt="Foto Pak Arip" class="hidden" />
+          <svg id="pak-arip-default-avatar" viewBox="0 0 120 120" role="img" aria-label="Foto Profil Pak Arip">
+            <defs>
+              <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#d1fae5" />
+                <stop offset="100%" stop-color="#a7f3d0" />
+              </linearGradient>
+              <linearGradient id="shirtGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#047857" />
+                <stop offset="100%" stop-color="#065f46" />
+              </linearGradient>
+            </defs>
+            <rect width="120" height="120" rx="16" fill="url(#bgGrad)" />
+            <path d="M22 118 C24 92, 40 82, 60 82 C80 82, 96 92, 98 118 Z" fill="url(#shirtGrad)" />
+            <polygon points="48,82 60,96 72,82 66,79 60,88 54,79" fill="#ecfdf5" />
+            <line x1="48" y1="84" x2="62" y2="106" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" />
+            <rect x="57" y="102" width="12" height="10" rx="2" fill="#ffffff" stroke="#065f46" stroke-width="1.5" />
+            <rect x="52" y="68" width="16" height="15" rx="6" fill="#e0a97d" />
+            <ellipse cx="36" cy="54" rx="5" ry="7" fill="#d89d6e" />
+            <ellipse cx="84" cy="54" rx="5" ry="7" fill="#d89d6e" />
+            <rect x="39" y="26" width="42" height="48" rx="20" fill="#e6b085" />
+            <path d="M39 44 C39 25, 48 20, 60 20 C73 20, 81 26, 81 44 C77 35, 69 32, 60 32 C50 32, 43 35, 39 44 Z" fill="#1e293b" />
+            <path d="M45 45 Q50 42 55 45" stroke="#1e293b" stroke-width="2.2" fill="none" stroke-linecap="round" />
+            <path d="M65 45 Q70 42 75 45" stroke="#1e293b" stroke-width="2.2" fill="none" stroke-linecap="round" />
+            <rect x="44" y="47" width="13" height="10" rx="2.5" fill="rgba(255,255,255,0.45)" stroke="#0f172a" stroke-width="2" />
+            <rect x="63" y="47" width="13" height="10" rx="2.5" fill="rgba(255,255,255,0.45)" stroke="#0f172a" stroke-width="2" />
+            <line x1="57" y1="51" x2="63" y2="51" stroke="#0f172a" stroke-width="2" />
+            <circle cx="50.5" cy="52" r="2.2" fill="#0f172a" />
+            <circle cx="69.5" cy="52" r="2.2" fill="#0f172a" />
+            <path d="M60 52 L58.5 60 L62 61" stroke="#b97d52" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M53 66 Q60 71.5 67 66" stroke="#7c3f1d" stroke-width="2.3" fill="none" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <div class="profile-info">
+          <div class="profile-row">
+            <span class="profile-name">Pak Arip</span>
+            <a href="tel:085604247042" onclick="event.stopPropagation();" class="phone-pill" title="Telepon Pak Arip 0856-0424-7042">0856-0424-7042</a>
+            <span class="status-pill">
+              <span id="pak-arip-status-dot" class="status-dot"></span>
+              <span id="pak-arip-status-text">Contoh</span>
+            </span>
+          </div>
+          <p class="profile-sub">Pendamping Bansos Kec. Mojo • Ketuk untuk info</p>
+        </div>
+      </button>
+
+      <div class="bar-actions">
+        <input type="file" id="pak-arip-photo-input" accept="image/*" class="hidden" aria-label="Pilih foto profil Pak Arip" />
+        <button type="button" id="btn-change-pak-arip-photo" class="btn btn-amber btn-sm" title="Ganti foto profil Pak Arip">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+          <span>Foto</span>
+        </button>
+
+        <button type="button" id="btn-open-perlinsos-guide" class="btn btn-primary btn-sm">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span>Panduan</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Konten Utama -->
+  <main class="container main-content">
+
+    <!-- Kartu Kontak Pak Arip -->
+    <section aria-label="Kontak Pak Arip Pendamping Bansos" class="card card-emerald">
+      <div class="contact-top">
+        <div class="contact-identity">
+          <div class="pa-box">PA</div>
+          <div>
+            <div class="contact-label">Pak Arip Selalu Ada • Pendamping Kec. Mojo</div>
+            <div class="contact-phone">HP: 0856-0424-7042</div>
+          </div>
+        </div>
+        <button type="button" id="btn-copy-pak-arip-hp" class="btn btn-secondary btn-sm" title="Salin nomor HP Pak Arip">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+          </svg>
+          <span>Salin HP</span>
+        </button>
+      </div>
+
+      <div class="grid-2 contact-actions">
+        <a
+          href="https://wa.me/6285604247042?text=Assalamualaikum%20Pak%20Arip%2C%20mohon%20bantuan%20cek%20nomor%20rekening%20Bansos%202026%20Kecamatan%20Mojo%20untuk%20Portal%20Perlinsos."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-wa btn-sm"
+        >Chat WhatsApp</a>
+        <a href="tel:085604247042" class="btn btn-dark btn-sm">Telepon Langsung</a>
+      </div>
+    </section>
+
+    <!-- 1. Mesin Pencari NIK -->
+    <section aria-labelledby="search-heading" class="card">
+      <div class="card-header">
+        <h2 id="search-heading" class="section-title">
+          <span class="icon-badge">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z" />
+            </svg>
+          </span>
+          Mesin Pencari NIK KPM
+        </h2>
+        <span id="dataset-counter" class="counter-pill">14 Data</span>
+      </div>
+
+      <form id="search-form" class="form-stack">
+        <div>
+          <div class="label-row">
+            <label for="nik-input" class="field-label">Masukkan NIK (16 Digit)</label>
+            <span id="nik-digit-badge" class="digit-badge">0 / 16 digit</span>
+          </div>
+          <div class="input-wrap">
+            <input
+              type="text"
+              id="nik-input"
+              inputmode="numeric"
+              pattern="[0-9]*"
+              autocomplete="off"
+              maxlength="16"
+              placeholder="Ketik 16 digit NIK atau sebagian NIK..."
+              class="nik-input"
+            />
+            <button type="button" id="clear-nik-btn" class="clear-btn hidden" title="Hapus NIK" aria-label="Hapus input NIK">✕</button>
+          </div>
+        </div>
+
+        <div class="grid-search-actions">
+          <button type="submit" id="btn-cari-nik" class="btn btn-primary btn-lg">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z" />
+            </svg>
+            <span>Cari NIK</span>
+          </button>
+          <button type="button" id="btn-reset-search" class="btn btn-secondary btn-lg" title="Reset pencarian">Reset</button>
+        </div>
+
+        <div class="grid-2">
+          <select id="filter-desa" class="select-input" aria-label="Filter Desa">
+            <option value="">Semua Desa di Kec. Mojo</option>
+          </select>
+          <select id="filter-bank" class="select-input" aria-label="Filter Bank">
+            <option value="">Semua Bank</option>
+          </select>
+        </div>
+      </form>
+
+      <div class="sample-row">
+        <span class="sample-label">Uji NIK:</span>
+        <button type="button" data-sample-nik="3506024508760001" class="sample-nik-btn">3506024508760001</button>
+        <button type="button" data-sample-nik="3506021204810004" class="sample-nik-btn">3506021204810004</button>
+        <button type="button" data-sample-nik="3506026111690009" class="sample-nik-btn">3506026111690009</button>
+      </div>
+    </section>
+
+    <!-- 2. Hasil Pencarian -->
+    <section aria-labelledby="results-heading" class="card">
+      <div class="results-head">
+        <h2 id="results-heading" class="section-title">Hasil Pencarian Rekening</h2>
+        <p id="results-summary" class="results-summary">
+          Masukkan 16 digit NIK KPM Bansos 2026 Kecamatan Mojo untuk menampilkan data rekening.
+        </p>
+      </div>
+      <div id="results-container" class="results-list"></div>
+    </section>
+
+    <!-- 3. Pengaturan Google Spreadsheet -->
+    <section aria-labelledby="spreadsheet-heading" class="card accordion-card">
+      <button type="button" id="toggle-sheet-panel-btn" aria-expanded="false" class="accordion-toggle">
+        <div class="accordion-left">
+          <span class="icon-badge icon-badge-amber">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M3 14h18m-9-4v8m-7 0h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+          </span>
+          <div>
+            <h2 id="spreadsheet-heading" class="section-title" style="font-size:0.875rem;">Pengaturan Google Spreadsheet</h2>
+            <p id="sheet-collapsed-subtitle" class="accordion-sub">Mode data contoh • ketuk untuk hubungkan Spreadsheet</p>
+          </div>
+        </div>
+        <div class="accordion-right">
+          <span id="connection-status-badge" class="conn-badge">
+            <span class="status-dot"></span>
+            <span>Contoh</span>
+          </span>
+          <svg id="toggle-sheet-panel-icon" class="chevron" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+          </svg>
+        </div>
+      </button>
+
+      <div id="spreadsheet-panel-body" class="accordion-body hidden">
+        <div>
+          <label for="spreadsheet-input" class="field-label-plain">URL / ID Google Spreadsheet atau Link CSV Publik</label>
+          <input type="text" id="spreadsheet-input" class="text-input" placeholder="Tempel link Sheets, ID, gviz/tq?tqx=out:csv, atau pub?output=csv..." />
+        </div>
+
+        <div class="grid-sheet-gid">
+          <div>
+            <label for="spreadsheet-gid" class="field-label-plain">GID Sheet</label>
+            <input type="text" id="spreadsheet-gid" value="0" placeholder="0" class="text-input" />
+          </div>
+          <button type="button" id="btn-connect-sheet" class="btn btn-primary btn-sm" style="height:2.4rem;">
+            <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
+            </svg>
+            <span>Hubungkan &amp; Muat</span>
+          </button>
+        </div>
+
+        <div style="display:flex;gap:0.5rem;">
+          <button type="button" id="btn-save-connection" class="btn btn-dark btn-sm" style="flex:1;">Simpan Koneksi</button>
+          <button type="button" id="btn-reload-data" class="btn btn-secondary btn-sm" title="Sinkronisasi Ulang">
+            <svg id="reload-icon" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+            </svg>
+            <span>Sync</span>
+          </button>
+          <button type="button" id="btn-use-sample" class="btn btn-amber btn-sm">Contoh</button>
+        </div>
+
+        <div id="connection-detail-text" class="info-box">
+          Menggunakan <strong>Data Contoh Kecamatan Mojo (2026)</strong>. Pastikan Spreadsheet dibagikan publik (<em>Anyone with the link can view</em>) atau dipublikasikan ke CSV.
+        </div>
+
+        <div class="sub-accordion">
+          <button type="button" id="toggle-guide-btn" class="sub-accordion-btn">
+            <span>Format Kolom Header &amp; Contoh Google Apps Script</span>
+            <svg id="toggle-guide-icon" class="chevron" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div id="guide-content" class="sub-accordion-body hidden">
+            <div>
+              <strong style="color:var(--slate-800);display:block;margin-bottom:0.4rem;">Header Kolom Wajib:</strong>
+              <div class="chip-list">
+                <span class="chip">NIK</span>
+                <span class="chip">NAMA</span>
+                <span class="chip">BANK</span>
+                <span class="chip">NO_REKENING</span>
+                <span class="chip">DESA</span>
+                <span class="chip" style="background:var(--slate-100);color:var(--slate-700);border-color:var(--slate-200);">STATUS_NOMINASI</span>
+              </div>
+            </div>
+            <div>
+              <div style="display:flex;align-items:center;justify-content:space-between;">
+                <strong style="color:var(--slate-800);">Google Apps Script (CSV):</strong>
+                <button type="button" id="btn-copy-gas" class="btn btn-amber btn-sm" style="padding:0.25rem 0.55rem;font-size:0.6875rem;">Salin Kode</button>
+              </div>
+              <pre id="gas-code-block" class="code-block"><code>function doGet(e) {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const sheet = ss.getSheetByName("DATA_KPM_2026") || ss.getSheets()[0];
+  const rows = sheet.getDataRange().getValues();
+  const csv = rows.map(r =&gt; r.map(v =&gt; '"' + String(v).replace(/"/g, '""') + '"').join(",")).join("\n");
+  return ContentService.createTextOutput(csv).setMimeType(ContentService.MimeType.CSV);
+}</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Catatan Privasi -->
+    <section aria-label="Catatan Privasi Data KPM" class="privacy-card">
+      <p class="privacy-title">Catatan Privasi Data KPM:</p>
+      <p>
+        NIK, Nama, dan No. Rekening KPM bersifat sensitif. Gunakan khusus untuk pengisian nominasi rekening pada <strong>Portal Perlinsos</strong> wilayah Kecamatan Mojo dan hindari menyebarkan data ke publik.
+      </p>
+    </section>
+  </main>
+
+  <!-- Modal Panduan & Info Pak Arip -->
+  <div id="perlinsos-modal" class="modal-backdrop hidden">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div style="display:flex;align-items:center;gap:0.65rem;">
+          <div class="pa-box" style="background:rgba(255,255,255,0.16);color:#fff;border-color:rgba(255,255,255,0.2);">PA</div>
+          <div>
+            <h3 class="modal-title">Pak Arip • Pendamping Bansos</h3>
+            <p class="modal-sub">Kecamatan Mojo • Portal Perlinsos 2026</p>
+          </div>
+        </div>
+        <button type="button" id="btn-close-perlinsos-modal" class="modal-close" aria-label="Tutup panduan">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-quote">
+          “Pastikan 16 digit NIK, NAMA, BANK, NO REKENING, dan NAMA DESA sesuai sebelum mengisi nominasi rekening pada <strong>Portal Perlinsos</strong> Kecamatan Mojo. Hubungi Pak Arip di HP <strong>0856-0424-7042</strong> jika ada kendala data.”
+        </div>
+
+        <div class="modal-row-box">
+          <div>
+            <div style="font-size:0.65rem;font-weight:700;color:var(--slate-500);text-transform:uppercase;">No. HP Pak Arip</div>
+            <div class="contact-phone">0856-0424-7042</div>
+          </div>
+          <div style="display:flex;gap:0.4rem;">
+            <button type="button" id="btn-modal-copy-hp" class="btn btn-secondary btn-sm">Salin</button>
+            <a href="https://wa.me/6285604247042" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">WA</a>
+          </div>
+        </div>
+
+        <div class="modal-row-box">
+          <span style="font-size:0.75rem;font-weight:600;">Foto Profil Pak Arip</span>
+          <div style="display:flex;gap:0.4rem;">
+            <button type="button" id="btn-modal-upload-photo" class="btn btn-primary btn-sm">Ganti Foto</button>
+            <button type="button" id="btn-modal-reset-photo" class="btn btn-secondary btn-sm">Reset</button>
+          </div>
+        </div>
+
+        <div class="step-item">
+          <span class="step-num">1</span>
+          <p><strong>Ketuk &amp; Ketik NIK:</strong> Masukkan 16 digit NIK (atau sebagian angka NIK) pada mesin pencari utama.</p>
+        </div>
+        <div class="step-item">
+          <span class="step-num">2</span>
+          <p><strong>Periksa Nama, Bank, No. Rekening &amp; Desa:</strong> Cocokkan identitas KPM dengan data nominasi Portal Perlinsos.</p>
+        </div>
+        <div class="step-item">
+          <span class="step-num">3</span>
+          <p><strong>Salin Sekali Ketuk:</strong> Tekan <em>Salin No. Rekening</em> atau <em>Salin NIK</em> untuk menghindari salah input saat pengisian.</p>
+        </div>
+        <div class="step-item">
+          <span class="step-num">4</span>
+          <p><strong>Sinkronisasi Spreadsheet:</strong> Buka menu <em>Pengaturan Google Spreadsheet</em> untuk menghubungkan sheet terbaru kapan saja.</p>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" id="btn-done-perlinsos-modal" class="btn btn-primary">Mengerti</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="teras-badge">Teras Mojo</div>
+      <p style="font-weight:600;color:var(--slate-700);">Tempat Edukasi dan Aspirasi dan Layanan Sosial Kecamatan Mojo</p>
+      <p>CEK NOMOR REKENING BANSOS 2026 • Kecamatan Mojo, Kab. Kediri</p>
+      <p>Pendamping: <strong>Pak Arip</strong> • HP: <a href="tel:085604247042" style="color:var(--emerald-700);font-weight:700;text-decoration:underline;">0856-0424-7042</a> • Portal Perlinsos 2026</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const STORAGE_KEY_SHEET_INPUT = 'mojo_bansos_2026_sheet_url_or_id';
+      const STORAGE_KEY_SHEET_GID = 'mojo_bansos_2026_sheet_gid';
+      const STORAGE_KEY_PAK_ARIP_PHOTO = 'mojo_bansos_2026_pak_arip_photo';
+      const PAK_ARIP_PHONE_DISPLAY = '0856-0424-7042';
+      const PAK_ARIP_PHONE_RAW = '085604247042';
+
+      const SAMPLE_KPM_DATA = [
+        { NIK: '3506024508760001', NAMA: 'Siti Aminah', BANK: 'BRI', NO_REKENING: '003401089234502', DESA: 'Mojo', STATUS_NOMINASI: 'Siap Nominasi Perlinsos' },
+        { NIK: '3506021204810004', NAMA: 'Bambang Hermawan', BANK: 'BNI', NO_REKENING: '1129485720', DESA: 'Tambibendo', STATUS_NOMINASI: 'Terverifikasi Rekening' },
+        { NIK: '3506026111690009', NAMA: 'Suparmi', BANK: 'Mandiri', NO_REKENING: '1710012948573', DESA: 'Mlati', STATUS_NOMINASI: 'Siap Nominasi Perlinsos' },
+        { NIK: '3506025302850002', NAMA: 'Lilik Suryani', BANK: 'BRI', NO_REKENING: '351201054321509', DESA: 'Keniten', STATUS_NOMINASI: 'Perlu Cek Buku Tabungan' },
+        { NIK: '3506020709740007', NAMA: 'Ahmad Jazuli', BANK: 'BTN', NO_REKENING: '002480150098412', DESA: 'Surat', STATUS_NOMINASI: 'Siap Nominasi Perlinsos' },
+        { NIK: '3506024810880003', NAMA: 'Rina Wijayanti', BANK: 'BRI', NO_REKENING: '634101029481501', DESA: 'Sukoanyar', STATUS_NOMINASI: 'Siap Nominasi Perlinsos' },
+        { NIK: '3506021906720006', NAMA: 'Katimin', BANK: 'BNI', NO_REKENING: '0894127654', DESA: 'Ngadi', STATUS_NOMINASI: 'Terverifikasi Rekening' },
+        { NIK: '3506025501790008', NAMA: 'Endang Wahyuningsih', BANK: 'Mandiri', NO_REKENING: '1710008765432', DESA: 'Petok', STATUS_NOMINASI: 'Siap Nominasi Perlinsos' },
+        { NIK: '3506022407830005', NAMA: 'Mochamad Rosyid', BANK: 'BRI', NO_REKENING: '003401112233508', DESA: 'Kedawung', STATUS_NOMINASI: 'Siap Nominasi Perlinsos' },
+        { NIK: '3506026703710011', NAMA: 'Sumiyati', BANK: 'BRI', NO_REKENING: '634101099887504', DESA: 'Kranding', STATUS_NOMINASI: 'Terverifikasi Rekening' },
+        { NIK: '3506021412800012', NAMA: 'Darmaji', BANK: 'BSI', NO_REKENING: '7219843215', DESA: 'Jugo', STATUS_NOMINASI: 'Siap Nominasi Perlinsos' },
+        { NIK: '3506025005860015', NAMA: 'Yuni Astuti', BANK: 'BNI', NO_REKENING: '1450982311', DESA: 'Maesan', STATUS_NOMINASI: 'Siap Nominasi Perlinsos' },
+        { NIK: '3506020308680014', NAMA: 'Suroto', BANK: 'BRI', NO_REKENING: '351201098765501', DESA: 'Ngetrep', STATUS_NOMINASI: 'Perlu Cek Buku Tabungan' },
+        { NIK: '3506026209900018', NAMA: 'Nurul Hidayah', BANK: 'Mandiri', NO_REKENING: '1710015544332', DESA: 'Mondo', STATUS_NOMINASI: 'Siap Nominasi Perlinsos' }
+      ];
+
+      const appState = {
+        records: SAMPLE_KPM_DATA.slice(),
+        sourceType: 'sample',
+        lastUpdated: null,
+        searchNik: '',
+        filterDesa: '',
+        filterBank: '',
+        hasSearched: false
+      };
+
+      const $ = (id) => document.getElementById(id);
+
+      const dom = {
+        nikInput: $('nik-input'),
+        clearNikBtn: $('clear-nik-btn'),
+        nikDigitBadge: $('nik-digit-badge'),
+        filterDesa: $('filter-desa'),
+        filterBank: $('filter-bank'),
+        searchForm: $('search-form'),
+        btnCariNik: $('btn-cari-nik'),
+        btnResetSearch: $('btn-reset-search'),
+        resultsContainer: $('results-container'),
+        resultsSummary: $('results-summary'),
+        datasetCounter: $('dataset-counter'),
+        spreadsheetInput: $('spreadsheet-input'),
+        spreadsheetGid: $('spreadsheet-gid'),
+        btnConnectSheet: $('btn-connect-sheet'),
+        btnSaveConnection: $('btn-save-connection'),
+        btnReloadData: $('btn-reload-data'),
+        reloadIcon: $('reload-icon'),
+        btnUseSample: $('btn-use-sample'),
+        connectionStatusBadge: $('connection-status-badge'),
+        connectionDetailText: $('connection-detail-text'),
+        pakAripStatusDot: $('pak-arip-status-dot'),
+        pakAripStatusText: $('pak-arip-status-text'),
+        toggleSheetPanelBtn: $('toggle-sheet-panel-btn'),
+        toggleSheetPanelIcon: $('toggle-sheet-panel-icon'),
+        spreadsheetPanelBody: $('spreadsheet-panel-body'),
+        sheetCollapsedSubtitle: $('sheet-collapsed-subtitle'),
+        toggleGuideBtn: $('toggle-guide-btn'),
+        toggleGuideIcon: $('toggle-guide-icon'),
+        guideContent: $('guide-content'),
+        btnCopyGas: $('btn-copy-gas'),
+        gasCodeBlock: $('gas-code-block'),
+        btnPakAripBar: $('btn-pak-arip-bar'),
+        btnOpenPerlinsosGuide: $('btn-open-perlinsos-guide'),
+        perlinsosModal: $('perlinsos-modal'),
+        btnClosePerlinsosModal: $('btn-close-perlinsos-modal'),
+        btnDonePerlinsosModal: $('btn-done-perlinsos-modal'),
+        btnCopyPakAripHp: $('btn-copy-pak-arip-hp'),
+        btnModalCopyHp: $('btn-modal-copy-hp'),
+        toastContainer: $('toast-container'),
+        photoInput: $('pak-arip-photo-input'),
+        btnChangePhoto: $('btn-change-pak-arip-photo'),
+        btnModalUploadPhoto: $('btn-modal-upload-photo'),
+        btnModalResetPhoto: $('btn-modal-reset-photo')
+      };
+
+      function escapeHtml(str) {
+        return String(str == null ? '' : str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function showToast(message, type) {
+        if (!dom.toastContainer) return;
+        const t = document.createElement('div');
+        t.className = 'toast ' + (type === 'success' ? 'success' : type === 'error' ? 'error' : '');
+        t.innerHTML = '<span class="toast-dot"></span><span>' + escapeHtml(message) + '</span>';
+        dom.toastContainer.appendChild(t);
+        setTimeout(() => {
+          t.style.opacity = '0';
+          t.style.transform = 'translateY(8px)';
+          t.style.transition = 'all 0.2s ease';
+          setTimeout(() => t.remove(), 220);
+        }, 2800);
+      }
+
+      function copyToClipboard(text, label) {
+        const cleanText = String(text == null ? '' : text).trim();
+        if (!cleanText) {
+          showToast(label + ' kosong, tidak dapat disalin.', 'error');
+          return;
+        }
+        if (navigator.clipboard && window.isSecureContext && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(cleanText)
+            .then(() => showToast(label + ' berhasil disalin: ' + cleanText, 'success'))
+            .catch(() => fallbackCopy(cleanText, label));
+        } else {
+          fallbackCopy(cleanText, label);
+        }
+      }
+
+      function fallbackCopy(cleanText, label) {
+        const ta = document.createElement('textarea');
+        ta.value = cleanText;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          const ok = document.execCommand('copy');
+          showToast(ok ? label + ' berhasil disalin: ' + cleanText : 'Gagal menyalin ' + label + '.', ok ? 'success' : 'error');
+        } catch (e) {
+          showToast('Gagal menyalin ' + label + '.', 'error');
+        }
+        document.body.removeChild(ta);
+      }
+
+      function parseCSV(csvText) {
+        const rows = [];
+        let currentRow = [];
+        let currentVal = '';
+        let insideQuotes = false;
+        const normalized = String(csvText || '').replace(/\r\n/g, '\n').replace(/\r/g, '\n');
+
+        for (let i = 0; i < normalized.length; i++) {
+          const ch = normalized[i];
+          const next = normalized[i + 1];
+          if (insideQuotes) {
+            if (ch === '"' && next === '"') {
+              currentVal += '"';
+              i++;
+            } else if (ch === '"') {
+              insideQuotes = false;
+            } else {
+              currentVal += ch;
+            }
+          } else {
+            if (ch === '"') {
+              insideQuotes = true;
+            } else if (ch === ',') {
+              currentRow.push(currentVal.trim());
+              currentVal = '';
+            } else if (ch === '\n') {
+              currentRow.push(currentVal.trim());
+              if (currentRow.some((c) => c !== '')) rows.push(currentRow);
+              currentRow = [];
+              currentVal = '';
+            } else {
+              currentVal += ch;
+            }
+          }
+        }
+        if (currentVal.length > 0 || currentRow.length > 0) {
+          currentRow.push(currentVal.trim());
+          if (currentRow.some((c) => c !== '')) rows.push(currentRow);
+        }
+        if (rows.length < 2) {
+          throw new Error('Format CSV tidak memiliki data baris atau header tidak lengkap.');
+        }
+
+        const headers = rows[0].map((h) => String(h || '').replace(/^\uFEFF/, '').trim().toUpperCase().replace(/\s+/g, '_'));
+        const findIdx = (list) => {
+          for (const k of list) {
+            const idx = headers.indexOf(k);
+            if (idx !== -1) return idx;
+          }
+          return -1;
+        };
+
+        const nikIdx = findIdx(['NIK', 'NO_NIK', 'NOMOR_NIK']);
+        const namaIdx = findIdx(['NAMA', 'NAMA_KPM', 'NAMA_LENGKAP', 'NAMA_PENERIMA']);
+        const bankIdx = findIdx(['BANK', 'NAMA_BANK', 'BANK_PENYALUR']);
+        const rekIdx = findIdx(['NO_REKENING', 'NO._REKENING', 'NOMOR_REKENING', 'REKENING', 'NOREK']);
+        const desaIdx = findIdx(['DESA', 'NAMA_DESA', 'KELURAHAN', 'DESA_KELURAHAN']);
+        const statusIdx = findIdx(['STATUS_NOMINASI', 'STATUS', 'KETERANGAN']);
+
+        if (nikIdx === -1 || namaIdx === -1 || bankIdx === -1 || rekIdx === -1 || desaIdx === -1) {
+          throw new Error('Kolom wajib tidak lengkap. Pastikan header memiliki: NIK, NAMA, BANK, NO_REKENING, DESA.');
+        }
+
+        const records = [];
+        for (let r = 1; r < rows.length; r++) {
+          const row = rows[r];
+          const nikClean = String(row[nikIdx] || '').replace(/\D/g, '').trim();
+          const namaVal = String(row[namaIdx] || '').trim();
+          const bankVal = String(row[bankIdx] || '').trim();
+          const rekVal = String(row[rekIdx] || '').replace(/^'/, '').trim();
+          const desaVal = String(row[desaIdx] || '').trim();
+          const statusVal = statusIdx !== -1 ? String(row[statusIdx] || '').trim() : 'Siap Nominasi Perlinsos';
+          if (!nikClean && !namaVal && !rekVal) continue;
+          records.push({
+            NIK: nikClean,
+            NAMA: namaVal || '-',
+            BANK: bankVal || '-',
+            NO_REKENING: rekVal || '-',
+            DESA: desaVal || '-',
+            STATUS_NOMINASI: statusVal || 'Siap Nominasi Perlinsos'
+          });
+        }
+        if (records.length === 0) throw new Error('Tidak ada baris data KPM yang valid.');
+        return records;
+      }
+
+      function buildSpreadsheetCsvUrl(inputRaw, gidRaw) {
+        const trimmed = String(inputRaw || '').trim();
+        const gid = String(gidRaw || '0').trim() || '0';
+        if (!trimmed) throw new Error('Masukkan ID atau URL Google Spreadsheet terlebih dahulu.');
+
+        if (/^https?:\/\//i.test(trimmed)) {
+          if (trimmed.includes('output=csv') || trimmed.includes('gviz/tq') || trimmed.includes('export?format=csv') || trimmed.includes('/exec')) {
+            return trimmed;
+          }
+          const matchId = trimmed.match(/\/spreadsheets\/d\/([a-zA-Z0-9-_]+)/);
+          if (matchId && matchId[1]) {
+            const gidMatch = trimmed.match(/[#&?]gid=([0-9]+)/);
+            const effGid = gidMatch ? gidMatch[1] : gid;
+            return 'https://docs.google.com/spreadsheets/d/' + matchId[1] + '/gviz/tq?tqx=out:csv&gid=' + encodeURIComponent(effGid);
+          }
+          return trimmed;
+        }
+        const cleanId = trimmed.replace(/[^a-zA-Z0-9-_]/g, '');
+        if (cleanId.length < 10) throw new Error('Format ID atau URL Google Spreadsheet tidak dikenali.');
+        return 'https://docs.google.com/spreadsheets/d/' + cleanId + '/gviz/tq?tqx=out:csv&gid=' + encodeURIComponent(gid);
+      }
+
+      function setLoadingState(loading) {
+        dom.btnConnectSheet.disabled = loading;
+        dom.btnReloadData.disabled = loading;
+        if (loading) dom.reloadIcon.classList.add('spin');
+        else dom.reloadIcon.classList.remove('spin');
+      }
+
+      function updateConnectionUI(errMsg) {
+        if (appState.sourceType === 'connected') {
+          dom.connectionStatusBadge.className = 'conn-badge connected';
+          dom.connectionStatusBadge.innerHTML = '<span class="status-dot connected"></span><span>Terhubung</span>';
+          dom.connectionDetailText.innerHTML = 'Terhubung ke Google Spreadsheet (' + appState.records.length + ' data KPM). Diperbarui pukul <strong>' + escapeHtml(appState.lastUpdated || '-') + '</strong>.';
+          dom.sheetCollapsedSubtitle.textContent = 'Terhubung • ' + appState.records.length + ' data KPM (' + (appState.lastUpdated || 'aktif') + ')';
+          dom.pakAripStatusDot.className = 'status-dot connected';
+          dom.pakAripStatusText.textContent = 'Live (' + appState.records.length + ')';
+        } else if (appState.sourceType === 'error') {
+          dom.connectionStatusBadge.className = 'conn-badge error';
+          dom.connectionStatusBadge.innerHTML = '<span class="status-dot error"></span><span>Gagal</span>';
+          dom.connectionDetailText.innerHTML = '<span style="color:var(--rose-700);font-weight:600;">' + escapeHtml(errMsg || 'Gagal terhubung.') + '</span> Data saat ini tetap ditampilkan.';
+          dom.sheetCollapsedSubtitle.textContent = 'Gagal memuat spreadsheet • ketuk untuk cek ulang';
+          dom.pakAripStatusDot.className = 'status-dot error';
+          dom.pakAripStatusText.textContent = 'Error';
+        } else {
+          dom.connectionStatusBadge.className = 'conn-badge';
+          dom.connectionStatusBadge.innerHTML = '<span class="status-dot"></span><span>Contoh</span>';
+          dom.connectionDetailText.innerHTML = 'Menggunakan <strong>Data Contoh Kecamatan Mojo (2026)</strong>. Masukkan ID atau URL Spreadsheet publik lalu klik <strong>Hubungkan &amp; Muat</strong>.';
+          dom.sheetCollapsedSubtitle.textContent = 'Mode data contoh • ketuk untuk hubungkan Spreadsheet';
+          dom.pakAripStatusDot.className = 'status-dot';
+          dom.pakAripStatusText.textContent = 'Contoh';
+        }
+        dom.datasetCounter.textContent = appState.records.length + ' Data';
+      }
+
+      async function connectAndFetchSpreadsheet(silent) {
+        const rawInput = dom.spreadsheetInput.value.trim();
+        const rawGid = dom.spreadsheetGid.value.trim() || '0';
+        if (!rawInput) {
+          if (!silent) showToast('Masukkan ID atau URL Google Spreadsheet terlebih dahulu.', 'error');
+          return;
+        }
+        let csvUrl = '';
+        try {
+          csvUrl = buildSpreadsheetCsvUrl(rawInput, rawGid);
+        } catch (err) {
+          if (!silent) showToast(err.message, 'error');
+          return;
+        }
+        setLoadingState(true);
+        try {
+          const sep = csvUrl.includes('?') ? '&' : '?';
+          const res = await fetch(csvUrl + sep + '_t=' + Date.now(), { cache: 'no-store' });
+          if (!res.ok) throw new Error('HTTP ' + res.status + ' — Pastikan akses spreadsheet diset publik.');
+          const text = await res.text();
+          if (text.trim().toLowerCase().startsWith('<!doctype html') || text.includes('<html')) {
+            throw new Error('Respons berupa halaman login HTML. Periksa izin akses publik (Viewer).');
+          }
+          appState.records = parseCSV(text);
+          appState.sourceType = 'connected';
+          appState.lastUpdated = new Date().toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+          updateConnectionUI();
+          populateFilterOptions();
+          renderResults();
+          if (!silent) showToast('Berhasil memuat ' + appState.records.length + ' data KPM.', 'success');
+        } catch (err) {
+          appState.sourceType = 'error';
+          updateConnectionUI(err.message);
+          if (!silent) showToast('Gagal memuat: ' + err.message, 'error');
+        } finally {
+          setLoadingState(false);
+        }
+      }
+
+      function useSampleDataset() {
+        appState.records = SAMPLE_KPM_DATA.slice();
+        appState.sourceType = 'sample';
+        appState.lastUpdated = null;
+        updateConnectionUI();
+        populateFilterOptions();
+        renderResults();
+        showToast('Kembali menggunakan Data Contoh Kecamatan Mojo (2026).', 'info');
+      }
+
+      function populateFilterOptions() {
+        const curDesa = dom.filterDesa.value;
+        const curBank = dom.filterBank.value;
+        const desaSet = new Set();
+        const bankSet = new Set();
+        appState.records.forEach((it) => {
+          if (it.DESA && it.DESA !== '-') desaSet.add(it.DESA.trim());
+          if (it.BANK && it.BANK !== '-') bankSet.add(it.BANK.trim());
+        });
+
+        dom.filterDesa.innerHTML = '<option value="">Semua Desa di Kec. Mojo</option>';
+        Array.from(desaSet).sort((a, b) => a.localeCompare(b, 'id')).forEach((d) => {
+          const opt = document.createElement('option');
+          opt.value = d;
+          opt.textContent = d;
+          if (d.toLowerCase() === curDesa.toLowerCase()) opt.selected = true;
+          dom.filterDesa.appendChild(opt);
+        });
+
+        dom.filterBank.innerHTML = '<option value="">Semua Bank</option>';
+        Array.from(bankSet).sort((a, b) => a.localeCompare(b, 'id')).forEach((b) => {
+          const opt = document.createElement('option');
+          opt.value = b;
+          opt.textContent = b;
+          if (b.toLowerCase() === curBank.toLowerCase()) opt.selected = true;
+          dom.filterBank.appendChild(opt);
+        });
+      }
+
+      function getFilteredRecords() {
+        const q = String(appState.searchNik || '').replace(/\D/g, '').trim();
+        const d = String(appState.filterDesa || '').trim().toLowerCase();
+        const b = String(appState.filterBank || '').trim().toLowerCase();
+        if (!q && !d && !b && !appState.hasSearched) return appState.records;
+        return appState.records.filter((item) => {
+          const okNik = !q || String(item.NIK || '').replace(/\D/g, '').includes(q);
+          const okDesa = !d || String(item.DESA || '').trim().toLowerCase() === d;
+          const okBank = !b || String(item.BANK || '').trim().toLowerCase() === b;
+          return okNik && okDesa && okBank;
+        });
+      }
+
+      function renderResults() {
+        const filtered = getFilteredRecords();
+        const q = String(appState.searchNik || '').replace(/\D/g, '').trim();
+
+        if (q.length > 0 && q.length < 16) {
+          dom.resultsSummary.innerHTML = 'NIK baru terisi <strong>' + q.length + '/16</strong> digit (kurang <strong>' + (16 - q.length) + '</strong> digit). Menampilkan <strong>' + filtered.length + '</strong> kecocokan awal.';
+        } else if (!q && !appState.filterDesa && !appState.filterBank) {
+          dom.resultsSummary.innerHTML = 'Menampilkan <strong>' + filtered.length + '</strong> data KPM tersedia. Ketik 16 digit NIK lalu tekan <strong>Cari NIK</strong>.';
+        } else {
+          const parts = [];
+          if (q) parts.push('NIK <strong>' + escapeHtml(q) + '</strong>');
+          if (appState.filterDesa) parts.push('Desa <strong>' + escapeHtml(appState.filterDesa) + '</strong>');
+          if (appState.filterBank) parts.push('Bank <strong>' + escapeHtml(appState.filterBank) + '</strong>');
+          dom.resultsSummary.innerHTML = 'Ditemukan <strong>' + filtered.length + '</strong> data KPM untuk ' + parts.join(' • ') + '.';
+        }
+
+        if (filtered.length === 0) {
+          dom.resultsContainer.innerHTML =
+            '<div class="empty-state">' +
+              '<div class="empty-icon">' +
+                '<svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">' +
+                  '<path stroke-linecap="round" stroke-linejoin="round" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />' +
+                '</svg>' +
+              '</div>' +
+              '<h3 class="empty-title">NIK Belum Ditemukan</h3>' +
+              '<p class="empty-desc">' + (q ? 'NIK <strong>' + escapeHtml(q) + '</strong> belum ditemukan pada data saat ini.' : 'Data tidak ditemukan untuk filter yang dipilih.') + '</p>' +
+              '<button type="button" id="btn-empty-reset" class="btn btn-secondary btn-sm" style="margin-top:0.75rem;">Reset Pencarian</button>' +
+            '</div>';
+          const btn = $('btn-empty-reset');
+          if (btn) btn.addEventListener('click', resetSearchFilters);
+          return;
+        }
+
+        dom.resultsContainer.innerHTML = filtered.map((item, idx) => {
+          const nik = escapeHtml(item.NIK);
+          const nama = escapeHtml(item.NAMA);
+          const bank = escapeHtml(item.BANK);
+          const rek = escapeHtml(item.NO_REKENING);
+          const desa = escapeHtml(item.DESA);
+          const status = escapeHtml(item.STATUS_NOMINASI || 'Siap Nominasi Perlinsos');
+
+          return (
+            '<article class="kpm-card">' +
+              '<div class="kpm-top">' +
+                '<div class="kpm-nik-group"><span class="kpm-index">#' + (idx + 1) + '</span><span>NIK: ' + nik + '</span></div>' +
+                '<span class="kpm-status">' + status + '</span>' +
+              '</div>' +
+              '<div class="kpm-table">' +
+                '<div class="kpm-row"><span class="kpm-key">NAMA :</span><span class="kpm-val">' + nama + '</span></div>' +
+                '<div class="kpm-row"><span class="kpm-key">BANK :</span><span class="kpm-val">' + bank + '</span></div>' +
+                '<div class="kpm-row highlight"><span class="kpm-key">NO REKENING :</span><span class="kpm-val rek">' + rek + '</span></div>' +
+                '<div class="kpm-row"><span class="kpm-key">NAMA DESA :</span><span class="kpm-val desa">' + desa + '</span></div>' +
+              '</div>' +
+              '<div class="grid-2">' +
+                '<button type="button" data-copy-nik="' + nik + '" class="btn btn-secondary btn-sm btn-copy-nik">Salin NIK</button>' +
+                '<button type="button" data-copy-rek="' + rek + '" class="btn btn-primary btn-sm btn-copy-rek">Salin No. Rekening</button>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join('');
+
+        dom.resultsContainer.querySelectorAll('.btn-copy-nik').forEach((btn) => {
+          btn.addEventListener('click', () => copyToClipboard(btn.getAttribute('data-copy-nik'), 'NIK'));
+        });
+        dom.resultsContainer.querySelectorAll('.btn-copy-rek').forEach((btn) => {
+          btn.addEventListener('click', () => copyToClipboard(btn.getAttribute('data-copy-rek'), 'No. Rekening'));
+        });
+      }
+
+      function updateNikBadge() {
+        const digits = dom.nikInput.value.replace(/\D/g, '');
+        dom.nikInput.value = digits;
+        dom.nikDigitBadge.textContent = digits.length + ' / 16 digit';
+        dom.nikDigitBadge.className = 'digit-badge' + (digits.length === 16 ? ' complete' : '');
+        if (digits.length > 0) dom.clearNikBtn.classList.remove('hidden');
+        else dom.clearNikBtn.classList.add('hidden');
+      }
+
+      function resetSearchFilters() {
+        dom.nikInput.value = '';
+        dom.filterDesa.value = '';
+        dom.filterBank.value = '';
+        appState.searchNik = '';
+        appState.filterDesa = '';
+        appState.filterBank = '';
+        appState.hasSearched = false;
+        updateNikBadge();
+        renderResults();
+        showToast('Pencarian dan filter direset.', 'info');
+      }
+
+      function applyPhoto(dataUrl) {
+        const img = $('pak-arip-custom-photo');
+        const svg = $('pak-arip-default-avatar');
+        if (!img || !svg) return;
+        if (dataUrl) {
+          img.src = dataUrl;
+          img.classList.remove('hidden');
+          svg.classList.add('hidden');
+        } else {
+          img.removeAttribute('src');
+          img.classList.add('hidden');
+          svg.classList.remove('hidden');
+        }
+      }
+
+      function handlePhotoFile(file) {
+        if (!file || !file.type.startsWith('image/')) {
+          showToast('Pilih file gambar (JPG, PNG, WebP).', 'error');
+          return;
+        }
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          const src = ev.target && ev.target.result;
+          if (typeof src !== 'string') return;
+          try {
+            localStorage.setItem(STORAGE_KEY_PAK_ARIP_PHOTO, src);
+            applyPhoto(src);
+            showToast('Foto profil Pak Arip diperbarui.', 'success');
+          } catch (e) {
+            showToast('Ukuran gambar terlalu besar untuk penyimpanan lokal.', 'error');
+          }
+        };
+        reader.readAsDataURL(file);
+      }
+
+      function bindEvents() {
+        dom.nikInput.addEventListener('input', () => {
+          updateNikBadge();
+          appState.searchNik = dom.nikInput.value.trim();
+          renderResults();
+        });
+
+        dom.clearNikBtn.addEventListener('click', () => {
+          dom.nikInput.value = '';
+          appState.searchNik = '';
+          appState.hasSearched = false;
+          updateNikBadge();
+          renderResults();
+          dom.nikInput.focus();
+        });
+
+        const triggerSearch = (e) => {
+          if (e) e.preventDefault();
+          updateNikBadge();
+          appState.searchNik = dom.nikInput.value.trim();
+          appState.filterDesa = dom.filterDesa.value;
+          appState.filterBank = dom.filterBank.value;
+          appState.hasSearched = true;
+          renderResults();
+          const n = getFilteredRecords().length;
+          showToast(n > 0 ? 'Ditemukan ' + n + ' data KPM.' : 'NIK belum ditemukan pada data saat ini.', n > 0 ? 'success' : 'info');
+        };
+
+        dom.searchForm.addEventListener('submit', triggerSearch);
+        dom.btnCariNik.addEventListener('click', triggerSearch);
+        dom.btnResetSearch.addEventListener('click', resetSearchFilters);
+
+        dom.filterDesa.addEventListener('change', () => {
+          appState.filterDesa = dom.filterDesa.value;
+          appState.hasSearched = true;
+          renderResults();
+        });
+        dom.filterBank.addEventListener('change', () => {
+          appState.filterBank = dom.filterBank.value;
+          appState.hasSearched = true;
+          renderResults();
+        });
+
+        document.querySelectorAll('.sample-nik-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const nik = btn.getAttribute('data-sample-nik') || '';
+            dom.nikInput.value = nik;
+            appState.searchNik = nik;
+            appState.hasSearched = true;
+            updateNikBadge();
+            renderResults();
+            showToast('Mencari contoh NIK ' + nik, 'info');
+          });
+        });
+
+        dom.btnConnectSheet.addEventListener('click', () => connectAndFetchSpreadsheet(false));
+        dom.btnSaveConnection.addEventListener('click', () => {
+          try {
+            localStorage.setItem(STORAGE_KEY_SHEET_INPUT, dom.spreadsheetInput.value.trim());
+            localStorage.setItem(STORAGE_KEY_SHEET_GID, dom.spreadsheetGid.value.trim() || '0');
+            showToast('Pengaturan koneksi disimpan di peramban.', 'success');
+          } catch (e) {
+            showToast('Gagal menyimpan pengaturan.', 'error');
+          }
+        });
+        dom.btnReloadData.addEventListener('click', () => {
+          if (dom.spreadsheetInput.value.trim()) connectAndFetchSpreadsheet(false);
+          else useSampleDataset();
+        });
+        dom.btnUseSample.addEventListener('click', useSampleDataset);
+
+        dom.toggleSheetPanelBtn.addEventListener('click', () => {
+          const isHidden = dom.spreadsheetPanelBody.classList.contains('hidden');
+          dom.spreadsheetPanelBody.classList.toggle('hidden');
+          dom.toggleSheetPanelBtn.setAttribute('aria-expanded', String(isHidden));
+          dom.toggleSheetPanelIcon.style.transform = isHidden ? 'rotate(180deg)' : 'rotate(0deg)';
+        });
+
+        dom.toggleGuideBtn.addEventListener('click', () => {
+          const isHidden = dom.guideContent.classList.contains('hidden');
+          dom.guideContent.classList.toggle('hidden');
+          dom.toggleGuideIcon.style.transform = isHidden ? 'rotate(180deg)' : 'rotate(0deg)';
+        });
+
+        dom.btnCopyGas.addEventListener('click', () => {
+          copyToClipboard(dom.gasCodeBlock ? dom.gasCodeBlock.innerText : '', 'Kode Google Apps Script');
+        });
+
+        const openModal = () => dom.perlinsosModal.classList.remove('hidden');
+        const closeModal = () => dom.perlinsosModal.classList.add('hidden');
+        dom.btnPakAripBar.addEventListener('click', openModal);
+        dom.btnOpenPerlinsosGuide.addEventListener('click', openModal);
+        dom.btnClosePerlinsosModal.addEventListener('click', closeModal);
+        dom.btnDonePerlinsosModal.addEventListener('click', closeModal);
+        dom.perlinsosModal.addEventListener('click', (e) => {
+          if (e.target === dom.perlinsosModal) closeModal();
+        });
+
+        dom.btnCopyPakAripHp.addEventListener('click', () => copyToClipboard(PAK_ARIP_PHONE_RAW, 'No. HP Pak Arip'));
+        dom.btnModalCopyHp.addEventListener('click', () => copyToClipboard(PAK_ARIP_PHONE_DISPLAY, 'No. HP Pak Arip'));
+
+        dom.btnChangePhoto.addEventListener('click', () => dom.photoInput.click());
+        dom.btnModalUploadPhoto.addEventListener('click', () => dom.photoInput.click());
+        dom.photoInput.addEventListener('change', (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (file) {
+            handlePhotoFile(file);
+            e.target.value = '';
+          }
+        });
+        dom.btnModalResetPhoto.addEventListener('click', () => {
+          try { localStorage.removeItem(STORAGE_KEY_PAK_ARIP_PHOTO); } catch (e) {}
+          applyPhoto('');
+          showToast('Foto profil Pak Arip dikembalikan ke bawaan.', 'info');
+        });
+      }
+
+      function init() {
+        try {
+          applyPhoto(localStorage.getItem(STORAGE_KEY_PAK_ARIP_PHOTO) || '');
+        } catch (e) {}
+        bindEvents();
+        updateNikBadge();
+        updateConnectionUI();
+        populateFilterOptions();
+        renderResults();
+        try {
+          const savedUrl = localStorage.getItem(STORAGE_KEY_SHEET_INPUT) || '';
+          const savedGid = localStorage.getItem(STORAGE_KEY_SHEET_GID) || '0';
+          if (savedUrl) {
+            dom.spreadsheetInput.value = savedUrl;
+            dom.spreadsheetGid.value = savedGid;
+            connectAndFetchSpreadsheet(true);
+          }
+        } catch (e) {}
+      }
+
+      if (document.readyState === 'loading') {
+        window.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>
